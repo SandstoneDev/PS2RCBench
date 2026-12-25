@@ -5,7 +5,7 @@
 Benchmarks on a real PSP of how a statically recompiled PlayStation 2 program runs: what each code-generation and
 high-level-emulation decision costs in CPU cycles, cache misses and memory stalls. All guest code is synthetic.
 
-| Icon | Bench | Measures | State |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Icon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Bench | Measures | State |
 |---|---|---|---|
 | [<img src="docs/images/transbench_icon.png" width="144" height="80" alt="transbench">](transbench/README.md) | [transbench](transbench/README.md) | cost of a guest instruction per code-generation strategy | measured 2026-12-24, [results](results/transbench/2026-12-24/README.md) |
 | [<img src="docs/images/icbench_icon.png" width="144" height="80" alt="icbench">](icbench/README.md) | [icbench](icbench/README.md) | code size and placement: instruction cache | measured 2026-12-24, [results](results/icbench/2026-12-24/README.md) |

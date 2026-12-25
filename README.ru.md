@@ -5,7 +5,7 @@
 Бенчмарки на настоящей PSP: как работает статически перекомпилированная программа PlayStation 2. Сколько тактов процессора,
 промахов кеша и ожидания памяти стоит каждое решение в генерации кода и в эмуляции системы (HLE). Весь код PS2 здесь синтетический.
 
-| Иконка | Бенч | Что измеряет | Состояние |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Иконка&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Бенч | Что измеряет | Состояние |
 |---|---|---|---|
 | [<img src="docs/images/transbench_icon.png" width="144" height="80" alt="transbench">](transbench/README.md) | [transbench](transbench/README.md) | цену инструкции PS2 при разных способах генерации кода | измерен 2026-12-24, [результаты](results/transbench/2026-12-24/README.md) |
 | [<img src="docs/images/icbench_icon.png" width="144" height="80" alt="icbench">](icbench/README.md) | [icbench](icbench/README.md) | размер и размещение кода: кеш инструкций | измерен 2026-12-24, [результаты](results/icbench/2026-12-24/README.md) |
