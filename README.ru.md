@@ -5,17 +5,17 @@
 Бенчмарки на настоящей PSP: как работает статически перекомпилированная программа PlayStation 2. Сколько тактов процессора,
 промахов кеша и ожидания памяти стоит каждое решение в генерации кода и в эмуляции системы (HLE). Весь код PS2 здесь синтетический.
 
-| Бенч | Что измеряет | Состояние |
-|---|---|---|
-| [transbench](transbench/README.md) | цену инструкции PS2 при разных способах генерации кода | измерен 2026-12-24, [результаты](results/transbench/2026-12-24/README.md) |
-| [icbench](icbench/README.md) | размер и размещение кода: кеш инструкций | измерен 2026-12-24, [результаты](results/icbench/2026-12-24/README.md) |
-| [vubench](vubench/README.md) | код VU0 / VU1: FPU, VFPU, интерпретатор; такты и точность | измерен 2026-12-24, [результаты](results/vubench/2026-12-24/README.md) |
-| [gmembench](gmembench/README.md) | память игры: окна адресов, scratchpad, раскладка данных, копирование, предвыборку | измерен 2026-12-24, [результаты](results/gmembench/2026-12-24/README.md) |
-| [gsgebench](gsgebench/README.md) | текстуры, палитры и меши PS2 на GE; эффекты поверх кадра | измерен 2026-12-24, [результаты](results/gsgebench/2026-12-24/README.md) |
-| [sndbench](sndbench/README.md) | звук SPU2: декодер, голоса, размер порции, Media Engine | измерен 2026-12-24, [результаты](results/sndbench/2026-12-24/README.md) |
-| [meportbench](meportbench/README.md) | работу для Media Engine: задания, передачу, общие данные, оба процессора и GE одновременно | измерен 2026-12-24, [результаты](results/meportbench/2026-12-24/README.md) |
-| [pacebench](pacebench/README.md) | виртуальное время, ожидание, темп кадров, скорость игры, загрузку | измерен 2026-12-24, [результаты](results/pacebench/2026-12-24/README.md) |
-| [discportbench](discportbench/README.md) | диск PS2 на Memory Stick: файлы или образ, мелкие чтения, загрузку во время игры | измерен 2026-12-24, [результаты](results/discportbench/2026-12-24/README.md) |
+| Иконка | Бенч | Что измеряет | Состояние |
+|---|---|---|---|
+| [<img src="docs/images/transbench_icon.png" width="144" height="80" alt="transbench">](transbench/README.md) | [transbench](transbench/README.md) | цену инструкции PS2 при разных способах генерации кода | измерен 2026-12-24, [результаты](results/transbench/2026-12-24/README.md) |
+| [<img src="docs/images/icbench_icon.png" width="144" height="80" alt="icbench">](icbench/README.md) | [icbench](icbench/README.md) | размер и размещение кода: кеш инструкций | измерен 2026-12-24, [результаты](results/icbench/2026-12-24/README.md) |
+| [<img src="docs/images/vubench_icon.png" width="144" height="80" alt="vubench">](vubench/README.md) | [vubench](vubench/README.md) | код VU0 / VU1: FPU, VFPU, интерпретатор; такты и точность | измерен 2026-12-24, [результаты](results/vubench/2026-12-24/README.md) |
+| [<img src="docs/images/gmembench_icon.png" width="144" height="80" alt="gmembench">](gmembench/README.md) | [gmembench](gmembench/README.md) | память игры: окна адресов, scratchpad, раскладка данных, копирование, предвыборку | измерен 2026-12-24, [результаты](results/gmembench/2026-12-24/README.md) |
+| [<img src="docs/images/gsgebench_icon.png" width="144" height="80" alt="gsgebench">](gsgebench/README.md) | [gsgebench](gsgebench/README.md) | текстуры, палитры и меши PS2 на GE; эффекты поверх кадра | измерен 2026-12-24, [результаты](results/gsgebench/2026-12-24/README.md) |
+| [<img src="docs/images/sndbench_icon.png" width="144" height="80" alt="sndbench">](sndbench/README.md) | [sndbench](sndbench/README.md) | звук SPU2: декодер, голоса, размер порции, Media Engine | измерен 2026-12-24, [результаты](results/sndbench/2026-12-24/README.md) |
+| [<img src="docs/images/meportbench_icon.png" width="144" height="80" alt="meportbench">](meportbench/README.md) | [meportbench](meportbench/README.md) | работу для Media Engine: задания, передачу, общие данные, оба процессора и GE одновременно | измерен 2026-12-24, [результаты](results/meportbench/2026-12-24/README.md) |
+| [<img src="docs/images/pacebench_icon.png" width="144" height="80" alt="pacebench">](pacebench/README.md) | [pacebench](pacebench/README.md) | виртуальное время, ожидание, темп кадров, скорость игры, загрузку | измерен 2026-12-24, [результаты](results/pacebench/2026-12-24/README.md) |
+| [<img src="docs/images/discportbench_icon.png" width="144" height="80" alt="discportbench">](discportbench/README.md) | [discportbench](discportbench/README.md) | диск PS2 на Memory Stick: файлы или образ, мелкие чтения, загрузку во время игры | измерен 2026-12-24, [результаты](results/discportbench/2026-12-24/README.md) |
 
 **Результаты в виде правил для портов: [REPORT по-русски](docs/REPORT.ru.md), [in English](docs/REPORT.md).**
 

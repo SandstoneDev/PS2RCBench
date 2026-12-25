@@ -5,17 +5,17 @@
 Benchmarks on a real PSP of how a statically recompiled PlayStation 2 program runs: what each code-generation and
 high-level-emulation decision costs in CPU cycles, cache misses and memory stalls. All guest code is synthetic.
 
-| Bench | Measures | State |
-|---|---|---|
-| [transbench](transbench/README.md) | cost of a guest instruction per code-generation strategy | measured 2026-12-24, [results](results/transbench/2026-12-24/README.md) |
-| [icbench](icbench/README.md) | code size and placement: instruction cache | measured 2026-12-24, [results](results/icbench/2026-12-24/README.md) |
-| [vubench](vubench/README.md) | VU0 / VU1 code: FPU, VFPU, interpreter; cycles and accuracy | measured 2026-12-24, [results](results/vubench/2026-12-24/README.md) |
-| [gmembench](gmembench/README.md) | guest memory: windows, scratchpad, layouts, copies, prefetch | measured 2026-12-24, [results](results/gmembench/2026-12-24/README.md) |
-| [gsgebench](gsgebench/README.md) | PS2 textures, palettes and meshes to the GE; post effects | measured 2026-12-24, [results](results/gsgebench/2026-12-24/README.md) |
-| [sndbench](sndbench/README.md) | SPU2 sound: decoder, voices, chunk size, Media Engine | measured 2026-12-24, [results](results/sndbench/2026-12-24/README.md) |
-| [meportbench](meportbench/README.md) | work for the Media Engine: jobs, handover, sharing, both CPUs and the GE at once | measured 2026-12-24, [results](results/meportbench/2026-12-24/README.md) |
-| [pacebench](pacebench/README.md) | virtual time, waiting, frame pace, game speed, loading | measured 2026-12-24, [results](results/pacebench/2026-12-24/README.md) |
-| [discportbench](discportbench/README.md) | a PS2 disc on the Memory Stick: files or image, small reads, loading while the game runs | measured 2026-12-24, [results](results/discportbench/2026-12-24/README.md) |
+| Icon | Bench | Measures | State |
+|---|---|---|---|
+| [<img src="docs/images/transbench_icon.png" width="144" height="80" alt="transbench">](transbench/README.md) | [transbench](transbench/README.md) | cost of a guest instruction per code-generation strategy | measured 2026-12-24, [results](results/transbench/2026-12-24/README.md) |
+| [<img src="docs/images/icbench_icon.png" width="144" height="80" alt="icbench">](icbench/README.md) | [icbench](icbench/README.md) | code size and placement: instruction cache | measured 2026-12-24, [results](results/icbench/2026-12-24/README.md) |
+| [<img src="docs/images/vubench_icon.png" width="144" height="80" alt="vubench">](vubench/README.md) | [vubench](vubench/README.md) | VU0 / VU1 code: FPU, VFPU, interpreter; cycles and accuracy | measured 2026-12-24, [results](results/vubench/2026-12-24/README.md) |
+| [<img src="docs/images/gmembench_icon.png" width="144" height="80" alt="gmembench">](gmembench/README.md) | [gmembench](gmembench/README.md) | guest memory: windows, scratchpad, layouts, copies, prefetch | measured 2026-12-24, [results](results/gmembench/2026-12-24/README.md) |
+| [<img src="docs/images/gsgebench_icon.png" width="144" height="80" alt="gsgebench">](gsgebench/README.md) | [gsgebench](gsgebench/README.md) | PS2 textures, palettes and meshes to the GE; post effects | measured 2026-12-24, [results](results/gsgebench/2026-12-24/README.md) |
+| [<img src="docs/images/sndbench_icon.png" width="144" height="80" alt="sndbench">](sndbench/README.md) | [sndbench](sndbench/README.md) | SPU2 sound: decoder, voices, chunk size, Media Engine | measured 2026-12-24, [results](results/sndbench/2026-12-24/README.md) |
+| [<img src="docs/images/meportbench_icon.png" width="144" height="80" alt="meportbench">](meportbench/README.md) | [meportbench](meportbench/README.md) | work for the Media Engine: jobs, handover, sharing, both CPUs and the GE at once | measured 2026-12-24, [results](results/meportbench/2026-12-24/README.md) |
+| [<img src="docs/images/pacebench_icon.png" width="144" height="80" alt="pacebench">](pacebench/README.md) | [pacebench](pacebench/README.md) | virtual time, waiting, frame pace, game speed, loading | measured 2026-12-24, [results](results/pacebench/2026-12-24/README.md) |
+| [<img src="docs/images/discportbench_icon.png" width="144" height="80" alt="discportbench">](discportbench/README.md) | [discportbench](discportbench/README.md) | a PS2 disc on the Memory Stick: files or image, small reads, loading while the game runs | measured 2026-12-24, [results](results/discportbench/2026-12-24/README.md) |
 
 **The results as porting rules: [REPORT](docs/REPORT.md), [по-русски](docs/REPORT.ru.md).**
 
