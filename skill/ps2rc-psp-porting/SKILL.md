@@ -5,8 +5,8 @@ description: "Use when a PS2 game recompiled with PS2RC (or another static recom
 
 # Porting a recompiled PS2 game to the PSP: measured rules
 
-Every number comes from PS2RCBench on a PSP-3008 at 333 MHz. The benches are synthetic (only what is marked "real port" is from a game): a percentage
-is the gain **in that piece of work**, never a forecast for the frame. Say "not measured" where a file here says so; do not fill the gap
+Every number comes from [PS2RCBench](https://github.com/SandstoneDev/PS2RCBench) on a PSP-3008 at 333 MHz. The benches are synthetic
+(only what is marked "real port" is from a game): a percentage is the gain **in that piece of work**, never a forecast for the frame. Say "not measured" where a file here says so; do not fill the gap
 with an estimate.
 
 **Valid for the PSP only.** On a Vita or another host use the way of measuring and the order "find the limit first". Every number and
@@ -37,7 +37,7 @@ Read the file of the topic before you answer or edit: the rules below have condi
 | keep the scratchpad copies, use the PSP's scratchpad | copies cost more than they save: -36 to -75 % without them | work in place |
 | prefetch with `CACHE 0x1E` | no gain in loops: the next access waits | touch fewer lines. (`CACHE 0x18` before overwriting whole lines does pay: memory.md) |
 | VFPU for everything | not bit-exact, half the results 1 ulp off, more after cancellation | picture only: lighting, particles, bones that place no hit box or attachment. Physics and logic stay on the exact path |
-| lower resolution, smaller textures, effects off | in the one port measured all pixels cost less than the noise | test with the 1 x 1 clip first |
+| lower resolution, smaller textures, effects off | in the one port measured, mipmaps already on, all pixels cost less than the noise | large textures without mipmaps: give them mipmaps first. Then test with the 1 x 1 clip |
 | disc thread below the game, or plain `sceIoReadAsync` | data after 100 ms, up to 189 | reader **above** the game (0x18 for a game at 0x20), or `sceIoChangeAsyncPriority` |
 | two frame buffers | 20 pictures a second when frames take 38 ms, where three give 26 | three |
 | many open files | the 11th open fails, log and saves included | one image or joined files |

@@ -35,5 +35,7 @@ Frames above 60 ms were not measured. To aim at 20 pictures a second means 50 ms
 - Beyond that: one step of double length, only if the game's logic allows another time step; otherwise steps by the clock save the
   speed and cost pictures.
 
-**Loading.** Let virtual time run free: pulling it up to the clock made the model's loading 1.6 times as long. Set the clocks equal once
+**Loading.** Never pull virtual time **up** to the clock: it made the model's loading 1.6 times as long. Let it run free. The one
+exception: loading screens with music, which would play too fast. There hold virtual time **back** while it is ahead of the clock (in the
+model, with every idle wait held to the clock, 2304 ms for 1616). Set the clocks equal once
 at the first game frame and after every film or pause, or the first frame lasts 433 ms after 400 ms of lead.

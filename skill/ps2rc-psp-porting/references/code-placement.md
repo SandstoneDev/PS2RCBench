@@ -15,6 +15,6 @@ Source: ICBENCH. Instruction cache: 16 KB, 2 ways, 64-byte lines.
 - Batch: finish one function for all objects before the next. A body repeated 4 times a visit runs at 2.13 instead of 4.70.
 - Three hot functions a multiple of 8 KB apart evict each other: 4.78 instead of 1.21. Two are fine.
 - Link order by subsystem, then calls, on 64-byte lines: -14 % in a synthetic frame, 9 of them from the 64-byte alignment alone (cause
-  not found). **Do not promise it for a port:** for a call trace of a real port, cache models on a PC found 8 to 10 % fewer misses in the mean, against an
+  not found). **Do not promise it for a port:** in a real port `-falign-*` had no effect. For a call trace of a real port, cache models on a PC found 8 to 10 % fewer misses in the mean, against an
   order already made from a profile. That is a model, not run on a PSP.
 - Code in VRAM instead of RAM, 256 KB: -18 % with the GE idle. While the GE draws: not measured.
