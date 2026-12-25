@@ -1,0 +1,2 @@
+# Keep every file byte for byte: raw logs stay as the PSP wrote them, scripts keep LF.
+* -text

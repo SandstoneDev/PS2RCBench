@@ -1,0 +1,61 @@
+/* kernels of kern.c */
+#ifndef KERN_H
+#define KERN_H
+#include "r5900_rt.h"
+uint32_t k_chase(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_read(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_write(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_write_cde(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_update(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_lw(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_ulw(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_seqf0(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_seqf1(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_seqf2(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_seqf4(R5900Mem m, uint32_t a, uint32_t n);
+uint32_t k_obj_near(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_obj_far(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_obj_a1(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_obj_a2(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_obj_a4(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_obj_soa(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_conf2(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_conf3(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_conf4(R5900Mem m, uint32_t l, uint32_t n, uint32_t st);
+uint32_t k_spr_alias(R5900Ctx *c, R5900Mem m, uint32_t src, uint32_t dst, uint32_t pa, uint32_t pb);
+uint32_t k_spr_check(R5900Ctx *c, R5900Mem m, uint32_t src, uint32_t dst, uint32_t pa, uint32_t pb);
+uint32_t k_spr_split(R5900Ctx *c, R5900Mem m, uint32_t src, uint32_t dst, uint32_t pa, uint32_t pb);
+uint32_t k_spr_static(R5900Ctx *c, R5900Mem m, uint32_t src, uint32_t dst, uint32_t pa, uint32_t pb);
+uint32_t k_spr_staticu(R5900Ctx *c, R5900Mem m, uint32_t src, uint32_t dst, uint32_t pa, uint32_t pb);
+uint32_t k_spr_inplace(R5900Ctx *c, R5900Mem m, uint32_t src, uint32_t dst, uint32_t pa, uint32_t pb);
+uint32_t k_lat_none0(const uint32_t *l, uint32_t n);
+uint32_t k_lat_fill0(const uint32_t *l, uint32_t n);
+uint32_t k_lat_early0(const uint32_t *l, uint32_t n);
+uint32_t k_lat_none16(const uint32_t *l, uint32_t n);
+uint32_t k_lat_fill16(const uint32_t *l, uint32_t n);
+uint32_t k_lat_early16(const uint32_t *l, uint32_t n);
+uint32_t k_lat_none32(const uint32_t *l, uint32_t n);
+uint32_t k_lat_fill32(const uint32_t *l, uint32_t n);
+uint32_t k_lat_early32(const uint32_t *l, uint32_t n);
+uint32_t k_lat_none64(const uint32_t *l, uint32_t n);
+uint32_t k_lat_fill64(const uint32_t *l, uint32_t n);
+uint32_t k_lat_early64(const uint32_t *l, uint32_t n);
+uint32_t k_lat_none128(const uint32_t *l, uint32_t n);
+uint32_t k_lat_fill128(const uint32_t *l, uint32_t n);
+uint32_t k_lat_early128(const uint32_t *l, uint32_t n);
+void c_words(uint8_t *d, const uint8_t *s, uint32_t n);
+void s_words(uint8_t *d, uint32_t v, uint32_t n);
+void c_vfpu(uint8_t *d, const uint8_t *s, uint32_t n);
+void s_vfpu(uint8_t *d, uint32_t v, uint32_t n);
+void c_vfpu_cde(uint8_t *d, const uint8_t *s, uint32_t n);
+void s_vfpu_cde(uint8_t *d, uint32_t v, uint32_t n);
+uint32_t k_lath_none16(const uint32_t *l, uint32_t n);
+uint32_t k_lath_fill16(const uint32_t *l, uint32_t n);
+uint32_t k_lath_none32(const uint32_t *l, uint32_t n);
+uint32_t k_lath_fill32(const uint32_t *l, uint32_t n);
+uint32_t k_lath_none64(const uint32_t *l, uint32_t n);
+uint32_t k_lath_fill64(const uint32_t *l, uint32_t n);
+uint32_t k_lath_none128(const uint32_t *l, uint32_t n);
+uint32_t k_lath_fill128(const uint32_t *l, uint32_t n);
+void k_guest(uint8_t *ram);
+#endif

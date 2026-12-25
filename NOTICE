@@ -1,0 +1,23 @@
+PS2RCBench
+Copyright (c) 2026 SandstoneDev
+
+MIT licence (LICENSE): everything in this repository except the files below.
+
+PS2RC License (LICENSE-PS2RC):
+  sndbench/spu2_lite.c, sndbench/spu2_lite.h      the sound engine of PS2RC, copied
+  transbench/gen/, transbench/rt/, vubench/gen/   not in this repository: made on your machine by transbench/tools/gen_transbench.py
+                                                  and vubench/tools/gen_vubench.py from the PS2RC source tree
+
+  Based on PS2RC by SandstoneDev
+  https://github.com/SandstoneDev/PS2RC
+  Community: https://discord.gg/wV8x46ZTDu
+
+The programs (EBOOT.PBP) of a release: TRANSBENCH, ICBENCH, VUBENCH, GMEMBENCH, SNDBENCH and MEPORTBENCH contain code from PS2RC, so
+the PS2RC License applies to them too. All programs contain parts of the PSP toolchain: see THIRD-PARTY-NOTICES.md.
+
+No game code, game data, console firmware, BIOS, key or console maker's SDK is included. Every guest program is synthetic and was
+written for these benchmarks. The figures in docs/ENGINEKNOBS.md come from one real game port; only times are given, no part of the
+game.
+
+Independent project, not affiliated with, authorised or endorsed by Sony Interactive Entertainment or any game developer or publisher.
+"PlayStation", "PS2", "PSP" and all other names are trademarks of their owners and are used only to say what was measured.

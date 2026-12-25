@@ -1,0 +1,58 @@
+group,name,variant,w,h,strip,mode,instructions_per_item
+empty,empty,hot,0,0,0,hot,48.00
+empty,empty,cold,0,0,0,cold,48.00
+tex,T8 linear,byte by byte,64,64,0,cold,12.19
+tex,T8 linear,words,64,64,0,cold,0.83
+tex,T8 linear,vfpu,64,64,0,cold,0.26
+tex,T8 from GS order,two passes,64,64,0,cold,19.12
+tex,T8 from GS order,table,64,64,0,cold,5.83
+tex,T8 from GS order,words,64,64,0,cold,2.71
+tex,T8 linear,byte by byte,128,128,0,cold,12.09
+tex,T8 linear,words,128,128,0,cold,0.81
+tex,T8 linear,vfpu,128,128,0,cold,0.24
+tex,T8 from GS order,two passes,128,128,0,cold,18.96
+tex,T8 from GS order,table,128,128,0,cold,5.81
+tex,T8 from GS order,words,128,128,0,cold,2.68
+tex,T8 linear,byte by byte,256,256,0,cold,12.05
+tex,T8 linear,words,256,256,0,cold,0.80
+tex,T8 linear,vfpu,256,256,0,cold,0.24
+tex,T8 from GS order,two passes,256,256,0,cold,18.88
+tex,T8 from GS order,table,256,256,0,cold,5.80
+tex,T8 from GS order,words,256,256,0,cold,2.67
+tex,T4 linear,words,64,128,0,cold,0.41
+tex,T4 linear,vfpu,64,128,0,cold,0.13
+tex,T4 from GS order,table,128,128,0,cold,14.11
+tex,T4 linear,words,128,256,0,cold,0.40
+tex,T4 linear,vfpu,128,256,0,cold,0.12
+tex,T4 from GS order,table,256,256,0,cold,14.10
+tex,CT32,8888,128,128,0,cold,8.92
+tex,CT32,5551,128,128,0,cold,16.86
+clut,256 colours,8888,0,0,0,cold,9.18
+clut,256 colours,4444,0,0,0,cold,15.32
+clut,256 colours,5551,0,0,0,cold,15.24
+mesh,convert,16 bytes,0,0,64,cold,32.29
+mesh,convert,12 bytes,0,0,64,cold,28.32
+mesh,convert,list,0,0,64,cold,76.02
+mesh,convert,degenerate,0,0,64,cold,32.43
+mesh,convert,16 bytes,0,0,32,cold,32.29
+mesh,convert,12 bytes,0,0,32,cold,28.32
+mesh,convert,list,0,0,32,cold,73.74
+mesh,convert,degenerate,0,0,32,cold,32.93
+mesh,convert,16 bytes,0,0,16,cold,32.29
+mesh,convert,12 bytes,0,0,16,cold,28.32
+mesh,convert,list,0,0,16,cold,69.18
+mesh,convert,degenerate,0,0,16,cold,33.93
+mesh,convert,16 bytes,0,0,8,cold,32.29
+mesh,convert,12 bytes,0,0,8,cold,28.32
+mesh,convert,list,0,0,8,cold,60.05
+mesh,convert,degenerate,0,0,8,cold,35.93
+frame,128 meshes,convert every frame,0,0,16,cold,2329.91
+frame,128 meshes,cached vertices,0,0,16,cold,524.84
+frame,128 meshes,cached list,0,0,16,cold,87.84
+frame,128 meshes,lookup + cached list,0,0,16,cold,103.84
+frame,128 meshes,lookup + checksum,0,0,16,cold,1007.84
+frame,128 meshes,convert every frame,0,0,16,hot,2329.91
+frame,128 meshes,cached vertices,0,0,16,hot,524.84
+frame,128 meshes,cached list,0,0,16,hot,87.84
+frame,128 meshes,lookup + cached list,0,0,16,hot,103.84
+frame,128 meshes,lookup + checksum,0,0,16,hot,1007.84

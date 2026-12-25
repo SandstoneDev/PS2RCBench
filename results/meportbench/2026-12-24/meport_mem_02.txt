@@ -1,0 +1,12 @@
+The main log is saved. Last part: which memory the ME sees.
+If the PSP hangs here, switch it off and tell me.
+MEPORTBENCH b1, memory
+memory: 08ffffc0: the ME reads the right value
+ME: reset register was 00000044, RAM size 2, bus clocks were 00000000, boots 1, state 2
+memory: 09000000: no answer
+ME: reset register was 00000044, RAM size 2, bus clocks were 00000000, boots 1, state 1, EXCEPTION cause 0000801c epc 88807d1c address 760338cd
+memory: 09200000: no answer
+ME: reset register was 00000044, RAM size 2, bus clocks were 00000000, boots 1, state 1, EXCEPTION cause 0000801c epc 88807d1c address 760338cd
+memory: 095f8200: no answer
+ME: reset register was 00000044, RAM size 2, bus clocks were 00000000, boots 1, state 1, EXCEPTION cause 0000801c epc 88807d1c address 760338cd
+END,complete

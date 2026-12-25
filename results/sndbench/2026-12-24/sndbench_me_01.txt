@@ -1,0 +1,26 @@
+The main log is saved. Last part: the Media Engine.
+If the PSP hangs here, switch it off and tell me.
+SNDBENCH b1, Media Engine
+H,piece,how,ms for 1 MB,MB/s,main thread's share of the CPU % (without its own waits),longest pause us,1 ms waits lasted at most us
+B,-,no reading,-,-,100,67,-
+B,4096,main waits,106.8,9.37,0.0,0,1000
+B,4096,thread below main,1235.0,0.81,99.4,70,1059
+B,4096,thread above main,104.4,9.58,67.2,626,1000
+B,16384,main waits,100.0,10.00,0.0,0,1000
+B,16384,thread below main,1234.8,0.81,99.4,100,1086
+B,16384,thread above main,99.7,10.03,70.3,627,1000
+B,65536,main waits,79.9,12.52,0.0,0,1000
+B,65536,thread below main,513.3,1.95,99.5,70,1100
+B,65536,thread above main,78.9,12.68,86.5,641,1000
+the Media Engine runs
+H,voices,volumes,chunk,main A,ME,ME while the main CPU loads memory,main C,load alone,load while the ME renders,main CPU per command,whole command us,ME cycles per us of it   (cycles per 48 kHz frame; per load)
+M,8,constant,256,921.840,928.756,930.801,921.660,74.67,74.82,10028,3744,318.2
+M,24,constant,256,2556.105,2560.783,2565.010,2577.443,74.65,74.82,9376,10035,327.2
+M,48,constant,256,5036.412,5004.539,5011.508,5037.357,74.63,74.72,9944,19496,329.0
+M,24,constant,64,2697.207,2699.938,2707.497,2733.232,74.68,74.68,9552,10569,327.9
+M,24,sweeping,256,2548.336,2551.236,2555.551,2586.959,74.63,75.06,9888,10015,326.6
+ME: reset register was 00000040, RAM size 2, bus clocks were 00000000, boots 1, state 2
+clock end: loop 30290 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+total 12 s, wrong results: 0
+END,complete

@@ -1,0 +1,104 @@
+devkit 0x06060110, PSP
+DISCPORTBENCH b3 - a PS2 disc on the Memory Stick
+model 8
+ARK settings: ms0:/PSP/SAVEDATA/ARK_01234/SETTINGS.TXT
+  always, cpuclock:333, on
+  always, mscache:16k, on
+  always, infernocache:lru, on
+  ULUS10201, infernocache, off
+  ULUS10328 ULES00968, infernocache, off
+  UCUS98640, infernocache, off
+  UCUS98640, mscache, off
+clock start: loop 30256 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+Do not press HOME, do not sleep. The first start writes 270 MB of test
+data (half a minute), then a minute and a half.
+data ready after 1703 ms: 1
+one more: 80020320
+
+9 of 48 files open at the same time (the image is open too)
+H,requests,how,ms a read: mean,median,90 %,most,files opened
+Y,mostly 6 files,files, opened for every read,18.76,18.77,19.22,19.96,100
+Y,mostly 6 files,files, 4 stay open,10.81,3.77,19.15,19.55,49
+Y,mostly 6 files,files, 8 stay open,7.68,3.27,19.02,19.46,29
+Y,mostly 6 files,files, as many open as go,7.53,3.26,19.04,19.52,28
+Y,mostly 6 files,one image,4.50,4.62,5.34,14.95,0
+Y,mostly 6 files,files, opened for every read (control),18.76,18.77,19.26,20.18,100
+Y,all files alike,files, opened for every read,18.86,18.87,19.28,19.78,100
+Y,all files alike,files, 4 stay open,18.08,18.89,19.39,19.76,95
+Y,all files alike,files, 8 stay open,17.61,18.86,19.37,19.72,92
+Y,all files alike,files, as many open as go,17.15,18.86,19.31,19.73,89
+Y,all files alike,one image,4.99,4.93,6.33,9.03,0
+Y,all files alike,files, opened for every read (control),18.87,18.89,19.33,20.29,100
+
+H,32 KB reads,within MB,ms: median,90 %,most,of that the seek call us
+K,anywhere,4,3.17,3.64,3.88,20
+K,anywhere,32,3.75,5.15,5.75,20
+K,anywhere,128,4.97,6.14,8.89,20
+K,anywhere,256,5.01,5.71,7.96,20
+K,start and end in turn,256,4.91,5.41,5.95,20
+K,anywhere (control),4,3.17,3.61,4.76,20
+
+H,KB a read,how,us a read,MiB a second
+Z,2,to a 64-byte line,203.8,9.58
+Z,2,16 bytes off,237.6,8.22
+Z,2,16 bytes off, through an aligned buffer,219.0,8.92
+Z,2,64 KB read-ahead, 16 bytes off,142.4,13.71
+Z,2,to a 64-byte line (control),203.8,9.59
+Z,4,to a 64-byte line,363.3,10.75
+Z,4,16 bytes off,396.9,9.84
+Z,4,16 bytes off, through an aligned buffer,404.3,9.66
+Z,4,64 KB read-ahead, 16 bytes off,282.4,13.83
+Z,4,to a 64-byte line (control),363.2,10.75
+Z,8,to a 64-byte line,683.7,11.43
+Z,8,16 bytes off,715.4,10.92
+Z,8,16 bytes off, through an aligned buffer,767.7,10.18
+Z,8,64 KB read-ahead, 16 bytes off,568.6,13.74
+Z,8,to a 64-byte line (control),685.0,11.40
+Z,16,to a 64-byte line,1327.4,11.77
+Z,16,16 bytes off,1352.8,11.55
+Z,16,16 bytes off, through an aligned buffer,1513.9,10.32
+Z,16,64 KB read-ahead, 16 bytes off,1200.9,13.01
+Z,16,to a 64-byte line (control),1331.0,11.74
+Z,32,to a 64-byte line,2139.3,14.61
+Z,32,16 bytes off,3434.6,9.10
+Z,32,16 bytes off, through an aligned buffer,2501.8,12.49
+Z,32,64 KB read-ahead, 16 bytes off,2389.4,13.08
+Z,32,to a 64-byte line (control),2123.7,14.71
+Z,64,to a 64-byte line,4063.4,15.38
+Z,64,16 bytes off,5548.6,11.26
+Z,64,16 bytes off, through an aligned buffer,4795.3,13.03
+Z,64,to a 64-byte line (control),4062.0,15.39
+Z,256,to a 64-byte line,15603.8,16.02
+Z,256,16 bytes off,17198.0,14.54
+Z,256,16 bytes off, through an aligned buffer,18774.2,13.32
+Z,256,to a 64-byte line (control),15601.0,16.02
+
+H,CPU work ms,how,picture ms: median,90 %,most,late pictures,pictures a second,data after ms: median,most,asked,not asked: still busy
+V,20,no loading,20.00,20.01,20.01,0,29.97,0.0,0.0,0,0
+V,20,read by the game thread,20.01,32.11,40.76,3,29.36,33.4,50.0,24,0
+V,20,reader thread below the game,20.02,20.04,20.15,0,29.97,33.4,66.8,24,0
+V,20,reader thread above the game,20.01,21.62,25.05,0,29.97,33.4,33.4,24,0
+V,20,reader above, 32 KB pieces,20.01,22.79,26.28,0,29.97,33.4,33.4,24,0
+V,20,sceIoReadAsync,20.02,20.06,20.15,0,29.97,33.4,66.8,24,0
+V,20,sceIoReadAsync, priority raised,20.02,21.64,25.05,0,29.97,33.4,33.4,24,0
+logs written by the thread: 8
+V,20,reader above, a thread writes a log,20.02,21.59,25.05,0,29.97,33.4,233.6,22,2
+V,20,reader above, the game thread writes a log,20.01,21.97,40.87,5,28.96,33.4,33.4,24,0
+V,20,no loading (control),20.01,20.01,20.02,0,29.97,0.0,0.0,0,0
+V,30,no loading,29.97,29.97,30.05,0,29.97,0.0,0.0,0,0
+V,30,read by the game thread,29.97,42.11,50.84,24,25.54,50.0,66.7,24,0
+V,30,reader thread below the game,30.01,30.01,30.08,0,29.97,100.1,166.8,22,2
+V,30,reader thread above the game,29.97,31.58,35.09,1,29.76,33.4,50.0,24,0
+V,30,reader above, 32 KB pieces,29.97,32.75,36.32,2,29.56,33.4,50.1,24,0
+V,30,sceIoReadAsync,30.02,30.03,30.12,0,29.97,100.0,166.8,22,2
+V,30,sceIoReadAsync, priority raised,29.97,31.59,35.12,1,29.76,33.4,50.1,24,0
+logs written by the thread: 6
+V,30,reader above, a thread writes a log,30.01,31.56,35.10,1,29.76,33.4,100.1,24,0
+V,30,reader above, the game thread writes a log,29.97,31.93,50.94,6,28.58,33.4,50.0,24,0
+V,30,no loading (control),29.96,29.96,29.97,0,29.97,0.0,0.0,0,0
+clock end: loop 30285 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+
+total 80 s, wrong results: 0
+END,complete

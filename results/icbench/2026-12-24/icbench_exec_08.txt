@@ -1,0 +1,7 @@
+ICBENCH b1, code in other memories
+M,memory,bytes,instructions,cycles after an I-cache invalidate,cycles again,result
+
+Last test: code in scratchpad and eDRAM. The main log is saved.
+If the PSP hangs here, switch it off and tell the line below.
+ram 12 KB ... 
+M,ram,12288,2940,14200,4082,ok

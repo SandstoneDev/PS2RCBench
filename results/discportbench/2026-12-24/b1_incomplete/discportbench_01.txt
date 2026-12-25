@@ -1,0 +1,93 @@
+devkit 0x06060110, PSP
+DISCPORTBENCH b1 - a PS2 disc on the Memory Stick
+model 8
+ARK settings: ms0:/PSP/SAVEDATA/ARK_01234/SETTINGS.TXT
+  always, cpuclock:333, on
+  always, mscache:16k, on
+  always, infernocache:lru, on
+  ULUS10201, infernocache, off
+  ULUS10328 ULES00968, infernocache, off
+  UCUS98640, infernocache, off
+  UCUS98640, mscache, off
+clock start: loop 30256 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+Do not press HOME, do not sleep. The first start writes 270 MB of test
+data (half a minute), then a minute and a half.
+free on the card: 12141 MB
+data ready after 24496 ms: 1
+
+9 of 48 files open at the same time (the image is open too)
+H,requests,how,ms a read: mean,median,90 %,most,files opened
+Y,mostly 6 files,files, opened for every read,18.73,18.74,19.21,19.80,100
+Y,mostly 6 files,files, 8 stay open,7.67,3.27,19.02,19.42,29
+X,layout: read failed
+
+H,32 KB reads,within MB,ms: median,90 %,most,of that the seek call us
+K,anywhere,4,3.18,3.65,3.88,21
+K,anywhere,32,3.76,5.16,5.77,21
+K,anywhere,128,4.98,6.15,9.75,21
+K,anywhere,256,5.03,5.92,7.97,21
+K,start and end in turn,256,4.90,5.36,5.82,21
+K,anywhere (control),4,3.17,3.60,4.79,21
+
+H,KB a read,how,us a read,MiB a second
+Z,2,to a 64-byte line,202.0,9.67
+Z,2,16 bytes off,236.4,8.26
+Z,2,16 bytes off, through an aligned buffer,216.7,9.01
+Z,2,64 KB read-ahead, 16 bytes off,142.7,13.68
+Z,2,to a 64-byte line (control),202.1,9.66
+Z,4,to a 64-byte line,360.8,10.83
+Z,4,16 bytes off,394.0,9.91
+Z,4,16 bytes off, through an aligned buffer,394.3,9.91
+Z,4,64 KB read-ahead, 16 bytes off,282.3,13.84
+Z,4,to a 64-byte line (control),360.3,10.84
+Z,8,to a 64-byte line,682.9,11.44
+Z,8,16 bytes off,713.2,10.95
+Z,8,16 bytes off, through an aligned buffer,768.8,10.16
+Z,8,64 KB read-ahead, 16 bytes off,569.1,13.73
+Z,8,to a 64-byte line (control),683.7,11.43
+Z,16,to a 64-byte line,1329.2,11.76
+Z,16,16 bytes off,1353.2,11.55
+Z,16,16 bytes off, through an aligned buffer,1513.3,10.33
+Z,16,64 KB read-ahead, 16 bytes off,1200.2,13.02
+Z,16,to a 64-byte line (control),1331.1,11.74
+Z,32,to a 64-byte line,2138.8,14.61
+Z,32,16 bytes off,3442.6,9.08
+Z,32,16 bytes off, through an aligned buffer,2501.9,12.49
+Z,32,64 KB read-ahead, 16 bytes off,2390.2,13.07
+Z,32,to a 64-byte line (control),2124.6,14.71
+Z,64,to a 64-byte line,4064.5,15.38
+Z,64,16 bytes off,5555.1,11.25
+Z,64,16 bytes off, through an aligned buffer,4805.0,13.01
+Z,64,to a 64-byte line (control),4060.4,15.39
+Z,256,to a 64-byte line,15608.0,16.02
+Z,256,16 bytes off,17203.2,14.53
+Z,256,16 bytes off, through an aligned buffer,18781.0,13.31
+Z,256,to a 64-byte line (control),15609.0,16.02
+
+H,CPU work ms,how,picture ms: median,90 %,most,late pictures,pictures a second,data after ms: median,most,asked,not asked: still busy
+X,stream: cannot start no loading
+X,stream: cannot start read by the game thread
+X,stream: cannot start reader thread below the game
+X,stream: cannot start reader thread above the game
+X,stream: cannot start reader above, 32 KB pieces
+X,stream: cannot start sceIoReadAsync
+X,stream: cannot start sceIoReadAsync, priority raised
+X,stream: cannot start reader above, a thread writes a log
+X,stream: cannot start reader above, the game thread writes a log
+X,stream: cannot start no loading (control)
+X,stream: cannot start no loading
+X,stream: cannot start read by the game thread
+X,stream: cannot start reader thread below the game
+X,stream: cannot start reader thread above the game
+X,stream: cannot start reader above, 32 KB pieces
+X,stream: cannot start sceIoReadAsync
+X,stream: cannot start sceIoReadAsync, priority raised
+X,stream: cannot start reader above, a thread writes a log
+X,stream: cannot start reader above, the game thread writes a log
+X,stream: cannot start no loading (control)
+clock end: loop 30283 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+
+total 40 s, wrong results: 21
+END,complete

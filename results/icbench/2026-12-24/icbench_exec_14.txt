@@ -1,0 +1,4 @@
+
+clock end of the last test: loop 30291 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+END,complete

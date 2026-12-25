@@ -1,0 +1,268 @@
+devkit 0x06060110, PSP
+VUBENCH b1 - VU0 / VU1 code: FPU, VFPU, interpreter
+47 cells, 5 rounds, hot 8 clones x 32 calls, cold 8 clones, caches emptied before every call
+model 8
+ARK settings: ms0:/PSP/SAVEDATA/ARK_01234/SETTINGS.TXT
+  always, cpuclock:333, on
+clock start: loop 30265 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+Do not press HOME, do not sleep. About a minute.
+
+N,xform,vector,16,167
+N,mmul,matrix product,4,131
+N,light,vertex,8,103
+N,integ,body,16,212
+N,dist,distance,16,227
+N,micro,call,8,72
+N,mempty,call,8,59
+counter window: open
+V,macro,ctx0,xform,64,64,0,0,ok
+V,macro,ctx0,mmul,64,64,0,0,ok
+V,macro,ctx0,light,32,32,0,0,ok
+V,macro,ctx0,integ,128,128,0,0,ok
+V,macro,ctx0,dist,16,16,0,0,ok
+V,macro,ctx,xform,64,64,0,0,ok
+V,macro,ctx,mmul,64,64,0,0,ok
+V,macro,ctx,light,32,32,0,0,ok
+V,macro,ctx,integ,128,128,0,0,ok
+V,macro,ctx,dist,16,16,0,0,ok
+V,macro,loc,xform,64,64,0,0,ok
+V,macro,loc,mmul,64,64,0,0,ok
+V,macro,loc,light,32,32,0,0,ok
+V,macro,loc,integ,128,128,0,0,ok
+V,macro,loc,dist,16,16,0,0,ok
+V,macro,locca2,xform,64,64,0,0,ok
+V,macro,locca2,mmul,64,64,0,0,ok
+V,macro,locca2,light,32,32,0,0,ok
+V,macro,locca2,integ,128,128,0,0,ok
+V,macro,locca2,dist,16,16,0,0,ok
+V,macro,vop,xform,29,64,32,0,ok
+V,macro,vop,mmul,8,64,16,0,ok
+V,macro,vop,light,10,32,6,0,ok
+V,macro,vop,integ,90,128,1,0,ok
+V,macro,vop,dist,5,16,3,0,ok
+V,macro,vopc,xform,29,64,32,0,ok
+V,macro,vopc,mmul,8,64,16,0,ok
+V,macro,vopc,light,10,32,6,0,ok
+V,macro,vopc,integ,90,128,1,0,ok
+V,macro,vopc,dist,5,16,3,0,ok
+V,macro,vidiom,xform,31,64,32,0,ok
+V,macro,vidiom,mmul,11,64,5,0,ok
+V,macro,vidiom,light,12,32,6,0,ok
+V,macro,vidiom,dist,7,16,3,0,ok
+V,macro,native,xform,64,64,0,0,ok
+V,macro,native,mmul,64,64,0,0,ok
+V,macro,native,light,32,32,0,0,ok
+V,macro,native,integ,128,128,0,0,ok
+V,macro,native,dist,16,16,0,0,ok
+V,micro,mem,micro,64,64,0,0,ok
+V,micro,loc,micro,64,64,0,0,ok
+V,micro,interp,micro,64,64,0,0,ok
+V,micro,vfpu,micro,17,64,38,0,ok
+V,micro,mem,mempty,60,60,0,0,ok
+V,micro,loc,mempty,60,60,0,0,ok
+V,micro,interp,mempty,60,60,0,0,ok
+V,micro,vfpu,mempty,60,60,0,0,ok
+results: 47 of 47 cells as expected
+E,hot,41.25,41.25,41.25
+E,cold,1494.50,1498.00,1496.50
+H,mode,group,variant,kernel,A,B,C,Bmin,Bmax,AC%,stall,imiss,dmiss,note   (cycles per call, the empty call subtracted)
+R,hot,macro,ctx0,xform,2934.19,8179.69,2934.19,8179.00,8185.81,0.00,0.00,0.000,0.000,
+R,hot,macro,ctx0,mmul,2786.00,8105.88,2786.00,8100.00,8106.12,0.00,5.88,0.094,0.000,
+R,hot,macro,ctx0,light,1594.00,4323.00,1594.00,4323.00,4329.06,0.00,0.00,0.000,0.000,
+R,hot,macro,ctx0,integ,2725.00,7912.00,2725.50,7912.00,7918.81,0.02,0.00,0.000,0.000,
+R,hot,macro,ctx0,dist,2650.44,5483.75,2650.44,5483.00,5490.12,0.00,0.00,0.000,0.000,
+R,hot,macro,ctx,xform,2933.00,4418.00,2934.19,4418.00,4424.56,0.04,0.00,0.000,0.000,
+R,hot,macro,ctx,mmul,2786.00,4816.06,2786.00,4810.00,4816.94,0.00,5.81,0.094,0.000,
+R,hot,macro,ctx,light,1594.00,2275.00,1594.00,2275.00,2281.69,0.00,0.00,0.000,0.000,
+R,hot,macro,ctx,integ,2725.50,4034.38,2725.00,4034.00,4040.06,-0.02,0.00,0.000,0.000,
+R,hot,macro,ctx,dist,2650.44,2907.00,2650.00,2907.00,2907.50,-0.02,0.00,0.000,0.000,
+R,hot,macro,loc,xform,2934.19,2933.00,2934.19,2933.00,2940.31,0.00,0.00,0.000,0.000,
+R,hot,macro,loc,mmul,2786.00,2786.00,2786.00,2786.00,2796.81,0.00,0.00,0.000,0.000,
+R,hot,macro,loc,light,1594.00,1594.00,1594.00,1594.00,1600.75,0.00,0.00,0.000,0.000,
+R,hot,macro,loc,integ,2725.50,2725.50,2725.00,2725.00,2725.50,-0.02,0.00,0.000,0.000,
+R,hot,macro,loc,dist,2650.00,2650.44,2650.44,2650.00,2656.12,0.02,0.00,0.000,0.000,
+R,hot,macro,locca2,xform,2934.19,3545.06,2934.19,3544.00,3550.12,0.00,0.00,0.000,0.000,
+R,hot,macro,locca2,mmul,2786.00,2879.00,2786.00,2879.00,2886.69,0.00,0.00,0.000,0.000,
+R,hot,macro,locca2,light,1594.00,1812.00,1594.00,1812.00,1818.81,0.00,0.00,0.000,0.000,
+R,hot,macro,locca2,integ,2725.00,3246.38,2725.00,3246.00,3252.25,0.00,0.00,0.000,0.000,
+R,hot,macro,locca2,dist,2650.00,2422.44,2650.00,2422.00,2422.44,0.00,0.00,0.000,0.000,
+R,hot,macro,vop,xform,2934.19,776.00,2934.19,776.00,782.06,0.00,0.00,0.000,0.000,
+R,hot,macro,vop,mmul,2786.00,501.00,2786.00,501.00,501.00,0.00,0.00,0.000,0.000,
+R,hot,macro,vop,light,1594.00,402.00,1594.00,402.00,402.00,0.00,0.00,0.000,0.000,
+R,hot,macro,vop,integ,2725.50,785.00,2725.00,785.00,785.38,-0.02,0.00,0.000,0.000,
+R,hot,macro,vop,dist,2650.00,1338.00,2650.44,1338.00,1344.19,0.02,0.00,0.000,0.000,
+R,hot,macro,vopc,xform,2934.19,943.00,2934.19,943.00,943.38,0.00,0.00,0.000,0.000,
+R,hot,macro,vopc,mmul,2786.00,707.00,2786.00,707.00,707.00,0.00,0.00,0.000,0.000,
+R,hot,macro,vopc,light,1594.00,525.00,1594.00,525.00,530.69,0.00,0.00,0.000,0.000,
+R,hot,macro,vopc,integ,2725.50,1109.00,2725.50,1109.00,1109.38,0.00,0.00,0.000,0.000,
+R,hot,macro,vopc,dist,2650.44,1584.00,2650.00,1584.00,1584.38,-0.02,0.00,0.000,0.000,
+R,hot,macro,vidiom,xform,2933.00,568.31,2933.00,568.00,574.06,0.00,0.00,0.000,0.000,
+R,hot,macro,vidiom,mmul,2786.00,293.00,2786.00,293.00,293.00,0.00,0.00,0.000,0.000,
+R,hot,macro,vidiom,light,1594.00,339.00,1594.00,339.00,339.00,0.00,0.00,0.000,0.000,
+R,hot,macro,vidiom,dist,2650.00,718.38,2650.44,718.00,718.38,0.02,0.00,0.000,0.000,
+R,hot,macro,native,xform,2934.19,2207.00,2934.19,2207.00,2207.00,0.00,0.00,0.000,0.000,
+R,hot,macro,native,mmul,2786.00,2246.00,2786.00,2246.00,2252.12,0.00,0.00,0.000,0.000,
+R,hot,macro,native,light,1594.00,993.00,1594.00,993.00,993.00,0.00,0.00,0.000,0.000,
+R,hot,macro,native,integ,2725.50,1840.00,2725.50,1840.00,1840.00,0.00,0.00,0.000,0.000,
+R,hot,macro,native,dist,2650.44,1024.00,2650.00,1024.00,1024.00,-0.02,0.00,0.000,0.000,
+R,hot,micro,mem,micro,4801.50,4937.31,4801.44,4936.81,4944.31,-0.00,6.31,0.000,0.094,
+R,hot,micro,loc,micro,4801.38,4801.38,4801.12,4801.12,4807.44,-0.01,6.38,0.000,0.094,
+R,hot,micro,interp,micro,4802.62,31058.56,4801.38,31054.50,31067.69,-0.03,142.53,0.000,2.188,
+R,hot,micro,vfpu,micro,4802.75,2231.00,4801.50,2230.75,2237.44,-0.03,3.94,0.000,0.062,
+R,hot,micro,mem,mempty,705.75,705.75,705.75,705.69,706.06,0.00,3.72,0.000,0.062,
+R,hot,micro,loc,mempty,705.75,705.69,705.75,705.69,706.00,0.00,3.69,0.000,0.062,
+R,hot,micro,interp,mempty,705.69,1719.81,705.94,1715.31,1727.50,0.04,249.81,0.000,4.062,
+R,hot,micro,vfpu,mempty,705.75,574.00,705.69,574.00,574.00,-0.01,0.00,0.000,0.000,
+R,cold,macro,ctx0,xform,5579.00,11220.25,5558.75,11220.25,11220.25,-0.36,3044.75,33.250,15.000,
+R,cold,macro,ctx0,mmul,6477.25,15553.00,6545.00,15553.00,15553.00,1.05,7462.88,109.000,18.000,noisy
+R,cold,macro,ctx0,light,3967.25,7274.25,3979.75,7274.25,7274.25,0.32,2954.88,32.375,14.000,
+R,cold,macro,ctx0,integ,5346.25,11209.50,5357.00,11209.50,11209.50,0.20,3292.50,25.250,26.000,
+R,cold,macro,ctx0,dist,4352.50,7561.50,4369.50,7561.50,7561.50,0.39,2074.38,16.375,16.000,
+R,cold,macro,ctx,xform,5578.50,6715.50,5550.00,6715.50,6715.50,-0.51,2296.62,20.125,14.000,
+R,cold,macro,ctx,mmul,6495.00,10052.00,6465.75,10052.00,10052.00,-0.45,5246.00,66.250,18.000,
+R,cold,macro,ctx,light,3993.25,4487.25,3946.50,4487.25,4487.25,-1.17,2212.00,19.750,14.000,noisy
+R,cold,macro,ctx,integ,5350.50,6606.00,5343.50,6606.00,6606.00,-0.13,2564.00,14.125,25.000,
+R,cold,macro,ctx,dist,4335.00,4531.50,4357.25,4531.50,4531.50,0.51,1619.00,10.250,15.000,
+R,cold,macro,loc,xform,5587.50,5546.50,5559.50,5546.50,5546.50,-0.50,2617.12,23.500,16.000,
+R,cold,macro,loc,mmul,6508.00,6494.25,6494.25,6494.25,6494.25,-0.21,3711.38,39.000,19.000,
+R,cold,macro,loc,light,3967.50,3946.25,3963.00,3946.25,3946.25,-0.11,2353.50,21.500,15.000,
+R,cold,macro,loc,integ,5342.00,5346.25,5346.25,5346.25,5346.25,0.08,2614.38,13.000,26.000,
+R,cold,macro,loc,dist,4376.50,4356.25,4365.50,4356.25,4356.25,-0.25,1700.38,10.375,15.000,
+R,cold,macro,locca2,xform,5565.75,5961.00,5553.75,5961.00,5961.00,-0.22,2419.00,20.500,16.000,
+R,cold,macro,locca2,mmul,6512.50,6642.00,6487.25,6642.00,6642.00,-0.39,3769.12,38.125,19.000,
+R,cold,macro,locca2,light,3966.50,4123.75,3959.50,4123.75,4123.75,-0.18,2315.50,19.250,15.000,
+R,cold,macro,locca2,integ,5323.50,5829.50,5353.50,5829.50,5829.50,0.56,2589.38,12.125,25.000,
+R,cold,macro,locca2,dist,4413.00,3936.75,4375.00,3936.75,3936.75,-0.86,1508.88,9.375,14.000,
+R,cold,macro,vop,xform,5579.50,1906.00,5558.25,1906.00,1906.00,-0.38,1188.50,5.250,11.000,
+R,cold,macro,vop,mmul,6486.00,1787.50,6484.00,1787.50,1787.50,-0.03,1332.75,5.125,14.000,
+R,cold,macro,vop,light,3967.25,1317.75,3966.75,1317.75,1317.75,-0.01,952.12,3.625,10.000,
+R,cold,macro,vop,integ,5353.00,2427.25,5342.25,2427.25,2427.25,-0.20,1750.12,3.625,22.000,
+R,cold,macro,vop,dist,4387.00,2354.00,4362.50,2354.00,2354.00,-0.56,1017.12,4.000,11.000,
+R,cold,macro,vopc,xform,5550.50,2040.00,5550.25,2040.00,2040.00,-0.00,1156.00,5.000,12.000,
+R,cold,macro,vopc,mmul,6500.50,2063.25,6493.75,2063.25,2063.25,-0.10,1451.50,6.375,15.000,
+R,cold,macro,vopc,light,3945.00,1613.50,4010.25,1613.50,1613.50,1.65,1132.88,4.875,11.000,noisy
+R,cold,macro,vopc,integ,5355.50,2862.50,5334.25,2862.50,2862.50,-0.40,1864.50,4.500,23.000,
+R,cold,macro,vopc,dist,4385.00,2660.25,4318.50,2660.25,2660.25,-1.52,1083.38,4.125,12.000,noisy
+R,cold,macro,vidiom,xform,5560.00,1687.50,5558.75,1687.50,1687.50,-0.02,1173.00,5.125,11.000,
+R,cold,macro,vidiom,mmul,6519.50,1409.50,6456.00,1409.50,1409.50,-0.97,1210.62,3.375,14.000,
+R,cold,macro,vidiom,light,3973.75,1256.25,3952.75,1256.25,1256.25,-0.53,954.00,3.125,10.000,
+R,cold,macro,vidiom,dist,4346.00,1697.75,4353.00,1697.75,1697.75,0.16,994.00,4.250,11.000,
+R,cold,macro,native,xform,5548.00,3140.25,5608.50,3140.25,3140.25,1.09,928.62,2.500,10.000,noisy
+R,cold,macro,native,mmul,6480.00,3392.50,6503.50,3392.50,3392.50,0.36,1139.62,2.875,13.000,
+R,cold,macro,native,light,3971.75,1882.75,3973.50,1882.75,1882.75,0.04,885.00,2.875,9.000,
+R,cold,macro,native,integ,5344.75,3467.75,5338.25,3467.75,3467.75,-0.12,1616.88,2.250,21.000,
+R,cold,macro,native,dist,4366.50,1865.50,4337.25,1865.50,1865.50,-0.67,837.75,2.000,10.000,
+R,cold,micro,mem,micro,8168.75,8553.25,8216.75,8553.25,8553.25,0.59,3630.88,36.250,18.000,
+R,cold,micro,loc,micro,8163.50,8270.75,8181.00,8270.75,8270.75,0.21,3483.38,35.250,18.000,
+R,cold,micro,interp,micro,8322.50,35293.75,8328.00,35293.75,35293.75,0.07,4383.50,40.250,25.000,
+R,cold,micro,vfpu,micro,8155.00,4326.50,8339.00,4326.50,4326.50,2.26,2114.12,17.250,14.000,noisy
+R,cold,micro,mem,mempty,2223.75,2327.50,2252.25,2327.50,2327.50,1.28,1626.38,10.750,12.000,noisy
+R,cold,micro,loc,mempty,2223.00,2230.75,2213.00,2230.75,2230.75,-0.45,1529.62,9.750,12.000,
+R,cold,micro,interp,mempty,2251.00,3530.75,2257.50,3530.75,3530.75,0.29,2062.62,14.750,16.000,
+R,cold,micro,vfpu,mempty,2231.00,1909.00,2230.75,1909.00,1909.00,-0.01,1334.88,9.750,10.000,
+
+H,op,form,cycles per turn (32 instructions + addiu bnez nop),operations per turn
+O,nop,free,37.000,32
+O,vadd.q,free,37.000,32
+O,vadd.q,chain,160.000,32
+O,vmul.q,free,37.000,32
+O,vmul.q,chain,160.000,32
+O,vscl.q,free,37.000,32
+O,vscl.q,chain,160.000,32
+O,vdot.q,free,37.000,32
+O,vdot.q,chain,224.000,32
+O,vtfm4.q,free,130.000,32
+O,vtfm4.q,chain,320.000,32
+O,vmmul.q,free,512.000,32
+O,vmin.q,free,37.000,32
+O,vmin.q,chain,160.000,32
+O,vdiv.s,free,448.000,32
+O,vsqrt.s,free,37.000,32
+O,vsqrt.s,chain,224.000,32
+O,vrcp.s,free,37.000,32
+O,vrcp.s,chain,224.000,32
+O,lv.q,free,37.000,32
+O,sv.q,free,227.000,32
+O,lv.q+sv.q,chain,163.000,16
+O,mtv,free,37.000,32
+O,mfv,free,197.000,32
+O,mtv+mfv,chain,179.000,16
+O,add.s,free,37.000,32
+O,add.s,chain,161.000,32
+O,mul.s,free,37.000,32
+O,mul.s,chain,161.000,32
+O,div.s,free,960.000,32
+O,sqrt.s,free,928.000,32
+O,mtc1,free,37.000,32
+O,mfc1,free,37.000,32
+H,accuracy,op,operands,clamp,n,same bits,same value,1 ulp,max ulp,same as FPU nearest,inf or nan
+A,add,ordinary,0,1024,595,595,429,1,1024,0
+A,add,ordinary,1,1024,595,595,429,1,1024,0
+A,add,any exponent,0,1024,530,530,494,1,1024,0
+A,add,any exponent,1,1024,530,530,494,1,1024,0
+A,add,one denormal,0,1024,1024,1024,0,0,1024,0
+A,add,one denormal,1,1024,1024,1024,0,0,1024,0
+A,add,one exponent 255,0,1024,0,0,0,0,0,1024
+A,add,one exponent 255,1,1024,497,497,527,1,1024,0
+A,mul,ordinary,0,1024,494,494,530,1,1024,0
+A,mul,ordinary,1,1024,494,494,530,1,1024,0
+A,mul,any exponent,0,1024,503,503,389,1,892,132
+A,mul,any exponent,1,1024,635,635,389,1,1024,0
+A,mul,one denormal,0,1024,1024,1024,0,0,1024,0
+A,mul,one denormal,1,1024,1024,1024,0,0,1024,0
+A,mul,one exponent 255,0,1024,0,0,0,0,0,1024
+A,mul,one exponent 255,1,1024,1024,1024,0,0,1024,0
+A,madd,ordinary,0,1024,405,405,479,128,1024,0
+A,madd,ordinary,1,1024,405,405,479,128,1024,0
+A,madd,any exponent,0,1024,404,404,374,8,894,130
+A,madd,any exponent,1,1024,470,470,432,1104757,1024,0
+A,madd,one denormal,0,1024,1024,1024,0,0,1024,0
+A,madd,one denormal,1,1024,1024,1024,0,0,1024,0
+A,madd,one exponent 255,0,1024,0,0,0,0,0,1024
+A,madd,one exponent 255,1,1024,510,510,514,1,1024,0
+A,dot3,ordinary,0,1024,198,198,592,128,630,0
+A,dot3,ordinary,1,1024,198,198,592,128,630,0
+A,dot3,any exponent,0,1024,222,222,346,33,466,334
+A,dot3,any exponent,1,1024,354,354,476,4076863487,787,0
+A,dot3,one denormal,0,1024,372,372,594,4,683,0
+A,dot3,one denormal,1,1024,372,372,594,4,683,0
+A,dot3,one exponent 255,0,1024,0,0,0,0,0,1024
+A,dot3,one exponent 255,1,1024,251,251,526,2,1024,0
+A,matvec row,ordinary,0,1024,133,133,470,64,559,0
+A,matvec row,ordinary,1,1024,133,133,470,64,559,0
+A,matvec row,any exponent,0,1024,147,148,259,2134062062,382,432
+A,matvec row,any exponent,1,1024,290,291,404,4221252607,801,0
+A,matvec row,one denormal,0,1024,196,196,593,32,594,0
+A,matvec row,one denormal,1,1024,196,196,593,32,594,0
+A,matvec row,one exponent 255,0,1024,0,0,0,0,0,1024
+A,matvec row,one exponent 255,1,1024,137,137,374,3,1024,0
+A,div,ordinary,0,1024,495,495,529,1,1024,0
+A,div,ordinary,1,1024,495,495,529,1,1024,0
+A,div,any exponent,0,1024,491,491,409,1,900,124
+A,div,any exponent,1,1024,615,615,409,1,1024,0
+A,div,one denormal,0,1024,512,512,0,0,512,512
+A,div,one denormal,1,1024,1024,1024,0,0,1024,0
+A,div,one exponent 255,0,1024,162,162,0,66597433,162,768
+A,div,one exponent 255,1,1024,700,700,324,1,1024,0
+A,sqrt,ordinary,0,1024,140,140,277,5,74,0
+A,sqrt,ordinary,1,1024,140,140,277,5,74,0
+A,sqrt,any exponent,0,1024,159,159,276,6,83,0
+A,sqrt,any exponent,1,1024,159,159,276,6,83,0
+A,sqrt,one denormal,0,1024,1024,1024,0,0,1024,0
+A,sqrt,one denormal,1,1024,1024,1024,0,0,1024,0
+A,sqrt,one exponent 255,0,1024,0,0,0,0,0,1024
+A,sqrt,one exponent 255,1,1024,0,0,0,3,0,0
+H,vu1,variant,mode,cycles per vertex,min,max,stall,imiss,dmiss   (64 vertices)
+U,scalar,hot,218.53,218.53,225.44,2.81,0.000,0.000
+U,scalar,cold,256.75,255.50,259.16,44.08,0.109,0.453
+U,vfpu,hot,57.56,57.56,61.22,2.83,0.000,0.000
+U,vfpu,cold,88.94,88.44,90.16,36.95,0.094,0.453
+U,copy,hot,20.44,20.44,24.09,2.81,0.000,0.000
+U,copy,cold,57.88,57.31,62.91,40.03,0.062,0.484
+vu1: largest screen difference VFPU - FPU 1 (1/16 pixel or 1 z step), copy ok
+counters: power callback slot 0, open rc 0, bus register was 0x00000000, enable was 0x00000000, window word 0 = 1, close read back 0x00000000
+clock end: loop 30277 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+total 3 s
+END,complete

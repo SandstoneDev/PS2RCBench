@@ -1,0 +1,296 @@
+group,name,variant,size,mode,instructions_per_item
+empty,empty,hot,0,hot,0.00
+empty,empty,cold,0,cold,34.00
+window,chase,ram,4096,hot,6.67
+window,chase,volatile,4096,hot,6.80
+window,chase,vram,4096,hot,6.80
+window,chase,scratchpad,4096,hot,6.80
+window,chase,ram,12288,hot,6.22
+window,chase,ram-uncached,12288,hot,6.27
+window,chase,volatile,12288,hot,6.27
+window,chase,volatile-uncached,12288,hot,6.27
+window,chase,vram,12288,hot,6.27
+window,chase,vram-uncached,12288,hot,6.27
+window,chase,scratchpad,12288,hot,6.27
+window,chase,scratchpad-uncached,12288,hot,6.27
+window,chase,ram,65536,hot,6.17
+window,chase,volatile,65536,hot,6.20
+window,chase,vram,65536,hot,6.20
+window,chase,ram,262144,hot,6.17
+window,chase,volatile,262144,hot,6.20
+window,chase,vram,262144,hot,6.20
+window,chase,ram,12288,cold,6.22
+window,chase,volatile,12288,cold,6.27
+window,chase,vram,12288,cold,6.27
+window,chase,scratchpad,12288,cold,6.27
+window,read,ram,4096,hot,2.67
+window,read,volatile,4096,hot,2.67
+window,read,vram,4096,hot,2.67
+window,read,scratchpad,4096,hot,2.67
+window,read,ram,12288,hot,2.64
+window,read,ram-uncached,12288,hot,2.64
+window,read,volatile,12288,hot,2.64
+window,read,volatile-uncached,12288,hot,2.64
+window,read,vram,12288,hot,2.64
+window,read,vram-uncached,12288,hot,2.64
+window,read,scratchpad,12288,hot,2.64
+window,read,scratchpad-uncached,12288,hot,2.64
+window,read,ram,65536,hot,2.64
+window,read,volatile,65536,hot,2.64
+window,read,vram,65536,hot,2.64
+window,read,ram,262144,hot,2.64
+window,read,volatile,262144,hot,2.64
+window,read,vram,262144,hot,2.64
+window,read,ram,12288,cold,2.64
+window,read,volatile,12288,cold,2.64
+window,read,vram,12288,cold,2.64
+window,read,scratchpad,12288,cold,2.64
+window,write,ram,4096,hot,2.49
+window,write,volatile,4096,hot,2.50
+window,write,vram,4096,hot,2.50
+window,write,scratchpad,4096,hot,2.50
+window,write,ram,12288,hot,2.46
+window,write,ram-uncached,12288,hot,2.46
+window,write,volatile,12288,hot,2.46
+window,write,volatile-uncached,12288,hot,2.46
+window,write,vram,12288,hot,2.46
+window,write,vram-uncached,12288,hot,2.46
+window,write,scratchpad,12288,hot,2.46
+window,write,scratchpad-uncached,12288,hot,2.46
+window,write,ram,65536,hot,2.45
+window,write,volatile,65536,hot,2.45
+window,write,vram,65536,hot,2.45
+window,write,ram,262144,hot,2.45
+window,write,volatile,262144,hot,2.45
+window,write,vram,262144,hot,2.45
+window,write,ram,12288,cold,2.46
+window,write,volatile,12288,cold,2.46
+window,write,vram,12288,cold,2.46
+window,write,scratchpad,12288,cold,2.46
+window,update,ram,4096,hot,20.67
+window,update,volatile,4096,hot,20.80
+window,update,vram,4096,hot,20.80
+window,update,scratchpad,4096,hot,20.80
+window,update,ram,12288,hot,20.22
+window,update,ram-uncached,12288,hot,20.27
+window,update,volatile,12288,hot,20.27
+window,update,volatile-uncached,12288,hot,20.27
+window,update,vram,12288,hot,20.27
+window,update,vram-uncached,12288,hot,20.27
+window,update,scratchpad,12288,hot,20.27
+window,update,scratchpad-uncached,12288,hot,20.27
+window,update,ram,65536,hot,20.17
+window,update,volatile,65536,hot,20.20
+window,update,vram,65536,hot,20.20
+window,update,ram,262144,hot,20.17
+window,update,volatile,262144,hot,20.20
+window,update,vram,262144,hot,20.20
+window,update,ram,12288,cold,20.22
+window,update,volatile,12288,cold,20.27
+window,update,vram,12288,cold,20.27
+window,update,scratchpad,12288,cold,20.27
+spr,batch,alias,4096,hot,181.52
+spr,batch,check,4096,hot,1523.38
+spr,batch,split,4096,hot,306.59
+spr,batch,static,4096,hot,170.57
+spr,batch,static-uncached,4096,hot,170.57
+spr,batch,inplace,4096,hot,72.47
+spr,batch,alias,4096,hot,205.57
+spr,batch,check,4096,hot,1559.47
+spr,batch,split,4096,hot,336.68
+spr,batch,static,4096,hot,194.62
+spr,batch,static-uncached,4096,hot,194.62
+spr,batch,inplace,4096,hot,96.52
+spr,batch,alias,4096,hot,229.57
+spr,batch,check,4096,hot,1595.47
+spr,batch,split,4096,hot,366.68
+spr,batch,static,4096,hot,218.62
+spr,batch,static-uncached,4096,hot,218.62
+spr,batch,inplace,4096,hot,120.52
+spr,batch,alias,4096,hot,277.57
+spr,batch,check,4096,hot,1667.47
+spr,batch,split,4096,hot,426.68
+spr,batch,static,4096,hot,266.62
+spr,batch,static-uncached,4096,hot,266.62
+spr,batch,inplace,4096,hot,168.52
+layout,in order,aos64,1024,hot,25.05
+layout,in order,aos48,1024,hot,25.05
+layout,in order,aos64-straddle,1024,hot,25.05
+layout,in order,aos256-grouped,1024,hot,25.05
+layout,in order,aos256-scattered,1024,hot,25.05
+layout,in order,soa,1024,hot,52.05
+layout,in order,soa-same-sets,1024,hot,52.05
+layout,random,aos64,1024,hot,25.05
+layout,random,aos48,1024,hot,25.05
+layout,random,aos64-straddle,1024,hot,25.05
+layout,random,aos256-grouped,1024,hot,25.05
+layout,random,aos256-scattered,1024,hot,25.05
+layout,random,soa,1024,hot,52.05
+layout,random,soa-same-sets,1024,hot,52.05
+layout,in order,aos64,128,hot,25.38
+layout,in order,aos48,128,hot,25.38
+layout,in order,aos64-straddle,128,hot,25.38
+layout,in order,aos256-grouped,128,hot,25.38
+layout,in order,aos256-scattered,128,hot,25.38
+layout,in order,soa,128,hot,52.38
+layout,in order,soa-same-sets,128,hot,52.38
+layout,random,aos64,128,hot,25.38
+layout,random,aos48,128,hot,25.38
+layout,random,aos64-straddle,128,hot,25.38
+layout,random,aos256-grouped,128,hot,25.38
+layout,random,aos256-scattered,128,hot,25.38
+layout,random,soa,128,hot,52.38
+layout,random,soa-same-sets,128,hot,52.38
+streams,2 arrays,apart,2048,hot,12.10
+streams,2 arrays,same-sets,2048,hot,12.10
+streams,3 arrays,apart,2048,hot,17.11
+streams,3 arrays,same-sets,2048,hot,17.11
+streams,4 arrays,apart,2048,hot,22.11
+streams,4 arrays,same-sets,2048,hot,22.11
+unaligned,word,lw aligned,4096,hot,3.30
+unaligned,word,lwl+lwr aligned,4096,hot,4.55
+unaligned,word,lwl+lwr by 1,4096,hot,4.55
+copy,hot,libc,16,hot,82.50
+copy,hot,words,16,hot,56.00
+copy,hot,vfpu,16,hot,57.00
+copy,hot,libc,64,hot,98.50
+copy,hot,words,64,hot,89.00
+copy,hot,vfpu,64,hot,71.00
+copy,hot,vfpu+cde,64,hot,61.00
+copy,hot,libc,256,hot,203.50
+copy,hot,words,256,hot,221.00
+copy,hot,vfpu,256,hot,104.00
+copy,hot,vfpu+cde,256,hot,100.00
+copy,hot,libc,1024,hot,623.50
+copy,hot,words,1024,hot,749.00
+copy,hot,vfpu,1024,hot,236.00
+copy,hot,vfpu+cde,1024,hot,256.00
+copy,hot,dmac,1024,hot,-
+copy,hot,libc,4096,hot,2303.50
+copy,hot,words,4096,hot,2861.00
+copy,hot,vfpu,4096,hot,764.00
+copy,hot,vfpu+cde,4096,hot,880.00
+copy,hot,dmac,4096,hot,-
+copy,cold,libc,16,cold,82.50
+copy,cold,words,16,cold,56.00
+copy,cold,vfpu,16,cold,57.00
+copy,cold,libc,64,cold,98.50
+copy,cold,words,64,cold,89.00
+copy,cold,vfpu,64,cold,71.00
+copy,cold,vfpu+cde,64,cold,61.00
+copy,cold,libc,256,cold,203.50
+copy,cold,words,256,cold,221.00
+copy,cold,vfpu,256,cold,104.00
+copy,cold,vfpu+cde,256,cold,100.00
+copy,cold,libc,1024,cold,623.50
+copy,cold,words,1024,cold,749.00
+copy,cold,vfpu,1024,cold,236.00
+copy,cold,vfpu+cde,1024,cold,256.00
+copy,cold,dmac,1024,cold,-
+copy,cold,libc,4096,cold,2303.50
+copy,cold,words,4096,cold,2861.00
+copy,cold,vfpu,4096,cold,764.00
+copy,cold,vfpu+cde,4096,cold,880.00
+copy,cold,dmac,4096,cold,-
+copy,cold,libc,16384,cold,9023.50
+copy,cold,words,16384,cold,11309.00
+copy,cold,vfpu,16384,cold,2876.00
+copy,cold,vfpu+cde,16384,cold,3376.00
+copy,cold,dmac,16384,cold,-
+copy,cold,libc,65536,cold,9023.50
+copy,cold,words,65536,cold,11309.00
+copy,cold,vfpu,65536,cold,2876.00
+copy,cold,vfpu+cde,65536,cold,3376.00
+copy,cold,dmac,65536,cold,-
+copy,cold,libc,262144,cold,9023.50
+copy,cold,words,262144,cold,11309.00
+copy,cold,vfpu,262144,cold,2876.00
+copy,cold,vfpu+cde,262144,cold,3376.00
+copy,cold,dmac,262144,cold,-
+set,hot,libc,16,hot,80.50
+set,hot,words,16,hot,51.00
+set,hot,vfpu,16,hot,57.00
+set,hot,libc,64,hot,88.50
+set,hot,words,64,hot,69.00
+set,hot,vfpu,64,hot,68.00
+set,hot,vfpu+cde,64,hot,58.00
+set,hot,libc,256,hot,145.50
+set,hot,words,256,hot,141.00
+set,hot,vfpu,256,hot,89.00
+set,hot,vfpu+cde,256,hot,82.00
+set,hot,libc,1024,hot,373.50
+set,hot,words,1024,hot,429.00
+set,hot,vfpu,1024,hot,173.00
+set,hot,vfpu+cde,1024,hot,178.00
+set,hot,libc,4096,hot,1285.50
+set,hot,words,4096,hot,1581.00
+set,hot,vfpu,4096,hot,509.00
+set,hot,vfpu+cde,4096,hot,562.00
+set,cold,libc,16,cold,80.50
+set,cold,words,16,cold,51.00
+set,cold,vfpu,16,cold,57.00
+set,cold,libc,64,cold,88.50
+set,cold,words,64,cold,69.00
+set,cold,vfpu,64,cold,68.00
+set,cold,vfpu+cde,64,cold,58.00
+set,cold,libc,256,cold,145.50
+set,cold,words,256,cold,141.00
+set,cold,vfpu,256,cold,89.00
+set,cold,vfpu+cde,256,cold,82.00
+set,cold,libc,1024,cold,373.50
+set,cold,words,1024,cold,429.00
+set,cold,vfpu,1024,cold,173.00
+set,cold,vfpu+cde,1024,cold,178.00
+set,cold,libc,4096,cold,1285.50
+set,cold,words,4096,cold,1581.00
+set,cold,vfpu,4096,cold,509.00
+set,cold,vfpu+cde,4096,cold,562.00
+set,cold,libc,16384,cold,4933.50
+set,cold,words,16384,cold,6189.00
+set,cold,vfpu,16384,cold,1853.00
+set,cold,vfpu+cde,16384,cold,2098.00
+set,cold,libc,65536,cold,4933.50
+set,cold,words,65536,cold,6189.00
+set,cold,vfpu,65536,cold,1853.00
+set,cold,vfpu+cde,65536,cold,2098.00
+set,cold,libc,262144,cold,4933.50
+set,cold,words,262144,cold,6189.00
+set,cold,vfpu,262144,cold,1853.00
+set,cold,vfpu+cde,262144,cold,2098.00
+latency,0 instructions,load at the use,262144,hot,7.01
+latency,0 instructions,fill first,262144,hot,7.01
+latency,0 instructions,load first,262144,hot,7.01
+latency,16 instructions,load at the use,262144,hot,23.01
+latency,16 instructions,fill first,262144,hot,23.01
+latency,16 instructions,load first,262144,hot,23.01
+latency,32 instructions,load at the use,262144,hot,39.01
+latency,32 instructions,fill first,262144,hot,39.01
+latency,32 instructions,load first,262144,hot,39.01
+latency,64 instructions,load at the use,262144,hot,71.01
+latency,64 instructions,fill first,262144,hot,71.01
+latency,64 instructions,load first,262144,hot,71.01
+latency,128 instructions,load at the use,262144,hot,135.01
+latency,128 instructions,fill first,262144,hot,135.01
+latency,128 instructions,load first,262144,hot,135.01
+latency,16 loads that hit,load at the use,262144,hot,23.01
+latency,16 loads that hit,fill first,262144,hot,23.01
+latency,32 loads that hit,load at the use,262144,hot,39.01
+latency,32 loads that hit,fill first,262144,hot,39.01
+latency,64 loads that hit,load at the use,262144,hot,71.01
+latency,64 loads that hit,fill first,262144,hot,71.01
+latency,128 loads that hit,load at the use,262144,hot,135.01
+latency,128 loads that hit,fill first,262144,hot,135.01
+fill-list,in order,none,1024,hot,25.05
+fill-list,in order,1 ahead,1024,hot,29.05
+fill-list,in order,2 ahead,1024,hot,29.05
+fill-list,in order,4 ahead,1024,hot,29.05
+fill-list,random,none,1024,hot,25.05
+fill-list,random,1 ahead,1024,hot,29.05
+fill-list,random,2 ahead,1024,hot,29.05
+fill-list,random,4 ahead,1024,hot,29.05
+fill-read,lines,none,262144,hot,3.14
+fill-read,lines,1 ahead,262144,hot,3.26
+fill-read,lines,2 ahead,262144,hot,3.26
+fill-read,lines,4 ahead,262144,hot,3.26
+cde-write,lines,plain,262144,hot,2.45
+cde-write,lines,create dirty,262144,hot,2.51

@@ -1,0 +1,45 @@
+The main log is saved. Last part: the CACHE Fill instruction.
+If the PSP hangs here, switch it off and tell me.
+GMEMBENCH b1, prefetch
+H,group,name,variant,size,p,q,mode,A,B,C,Bmin,Bmax,AC%,stall,imiss,dmiss,dwb,note   (per item: cycles, then counters; empty pass subtracted)
+R,latency,0 instructions,load at the use,262144,0,0,hot,78.916,78.948,78.936,78.915,80.351,0.02,-,-,-,-,
+R,latency,0 instructions,fill first,262144,0,0,hot,78.934,84.742,78.942,84.715,86.147,0.01,-,-,-,-,
+R,latency,0 instructions,load first,262144,0,0,hot,78.920,78.938,78.920,78.926,80.619,0.00,-,-,-,-,
+R,latency,16 instructions,load at the use,262144,16,0,hot,95.485,94.015,95.492,93.985,95.531,0.01,-,-,-,-,
+R,latency,16 instructions,fill first,262144,16,0,hot,94.069,84.740,94.000,84.718,86.581,-0.07,-,-,-,-,
+R,latency,16 instructions,load first,262144,16,0,hot,94.114,90.549,94.049,89.127,90.891,-0.07,-,-,-,-,
+R,latency,32 instructions,load at the use,262144,32,0,hot,109.752,109.598,109.690,109.557,111.227,-0.06,-,-,-,-,
+R,latency,32 instructions,fill first,262144,32,0,hot,109.659,84.723,109.619,84.698,86.096,-0.04,-,-,-,-,
+R,latency,32 instructions,load first,262144,32,0,hot,109.789,104.307,109.626,104.290,105.874,-0.15,-,-,-,-,
+R,latency,64 instructions,load at the use,262144,64,0,hot,142.869,142.740,141.185,142.718,142.757,-1.18,-,-,-,-,noisy
+R,latency,64 instructions,fill first,262144,64,0,hot,141.153,84.798,141.207,84.777,86.187,0.04,-,-,-,-,
+R,latency,64 instructions,load first,262144,64,0,hot,142.756,135.147,141.147,135.143,136.153,-1.13,-,-,-,-,noisy
+R,latency,128 instructions,load at the use,262144,128,0,hot,207.105,207.202,207.082,205.485,207.248,-0.01,-,-,-,-,
+R,latency,128 instructions,fill first,262144,128,0,hot,207.101,144.939,206.189,144.928,146.687,-0.44,-,-,-,-,
+R,latency,128 instructions,load first,262144,128,0,hot,207.172,200.594,207.119,198.891,200.620,-0.03,-,-,-,-,
+R,latency,16 loads that hit,load at the use,262144,16,0,hot,95.140,96.580,95.200,95.121,96.873,0.06,-,-,-,-,
+R,latency,16 loads that hit,fill first,262144,16,0,hot,96.564,100.407,96.481,100.315,101.950,-0.09,-,-,-,-,
+R,latency,32 loads that hit,load at the use,262144,32,0,hot,110.573,110.532,110.512,110.505,112.301,-0.05,-,-,-,-,
+R,latency,32 loads that hit,fill first,262144,32,0,hot,110.558,116.974,110.547,116.886,118.516,-0.01,-,-,-,-,
+R,latency,64 loads that hit,load at the use,262144,64,0,hot,142.013,143.621,141.954,143.555,143.673,-0.04,-,-,-,-,
+R,latency,64 loads that hit,fill first,262144,64,0,hot,141.984,149.733,142.001,149.717,149.766,0.01,-,-,-,-,
+R,latency,128 loads that hit,load at the use,262144,128,0,hot,206.352,205.637,207.377,205.584,207.398,0.50,-,-,-,-,
+R,latency,128 loads that hit,fill first,262144,128,0,hot,207.401,212.749,207.384,211.065,212.891,-0.01,-,-,-,-,
+R,fill-list,in order,none,1024,64,0,hot,113.870,113.864,115.051,113.800,115.203,1.04,-,-,-,-,noisy
+R,fill-list,in order,1 ahead,1024,64,0,hot,113.836,114.084,113.858,114.042,115.482,0.02,-,-,-,-,
+R,fill-list,in order,2 ahead,1024,64,0,hot,113.872,114.046,113.839,113.997,115.629,-0.03,-,-,-,-,
+R,fill-list,in order,4 ahead,1024,64,0,hot,113.878,114.564,113.870,114.044,115.569,-0.01,-,-,-,-,
+R,fill-list,random,none,1024,64,256,hot,114.562,114.519,114.551,114.501,116.055,-0.01,-,-,-,-,
+R,fill-list,random,1 ahead,1024,64,256,hot,115.310,114.668,114.520,114.568,116.189,-0.68,-,-,-,-,
+R,fill-list,random,2 ahead,1024,64,256,hot,114.525,114.944,114.534,114.895,116.314,0.01,-,-,-,-,
+R,fill-list,random,4 ahead,1024,64,256,hot,114.521,115.310,114.530,114.840,116.131,0.01,-,-,-,-,
+R,fill-read,lines,none,262144,0,0,hot,6.986,6.990,6.986,6.987,6.991,-0.01,-,-,-,-,
+R,fill-read,lines,1 ahead,262144,0,0,hot,6.988,6.987,6.987,6.987,6.992,-0.01,-,-,-,-,
+R,fill-read,lines,2 ahead,262144,0,0,hot,6.986,6.989,6.985,6.987,6.991,-0.01,-,-,-,-,
+R,fill-read,lines,4 ahead,262144,0,0,hot,7.390,6.989,6.986,6.988,6.991,-5.48,-,-,-,-,noisy
+R,cde-write,lines,plain,262144,0,0,hot,8.646,8.640,8.642,8.640,8.647,-0.05,-,-,-,-,
+R,cde-write,lines,create dirty,262144,0,0,hot,8.639,4.579,8.642,4.575,4.863,0.03,-,-,-,-,
+clock end: loop 30290 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+total 40 s, wrong results: 0
+END,complete

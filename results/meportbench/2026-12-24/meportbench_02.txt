@@ -1,0 +1,95 @@
+devkit 0x06060110, PSP
+MEPORTBENCH b1 - work for the Media Engine
+model 8
+ARK settings: ms0:/PSP/SAVEDATA/ARK_01234/SETTINGS.TXT
+  always, cpuclock:333, on
+clock start: loop 30264 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+program ends at 08c41fd4
+5 rounds. Do not press HOME, do not sleep. Half a minute.
+packed: 52857 of 131072 bytes
+H,job,output bytes,main A,ME,main C,ME stores uncached,main CPU to start it,start to finish   (cycles, all units, cold caches)
+J,meshes to GE vertices,98304,530658,551275,531052,413261,2432,581164
+J,transform (FPU),65536,1214606,1225719,1215288,1171553,2364,1248820
+J,texture 256x256 GS order,65536,358252,366437,358358,311019,2380,389102
+J,sound 24 voices,4096,1314694,1307447,1314324,1300465,2370,1331234
+J,unpack 128 KB,131072,1321078,1334301,1321840,6333149,2384,1367340
+J,checksum 128 KB,512,250750,280325,250976,281971,2334,289024
+J,copy 256 KB,262144,889110,903857,863748,826153,2346,925792
+J,transform (VFPU),65536,792076,-,792206,-,-,-
+
+H,meshes in the job,caches,main CPU does it itself A,C,main CPU's part,push to done,main CPU reads its 8 KB again   (cycles)
+Q,1,whole caches,3938,4054,10940,18154,8650
+Q,1,ranges,3970,4460,1600,5928,1200
+Q,1,ranges and uncached output,4492,3908,1384,5168,1128
+Q,1,input never changes,5136,5064,206,2772,1072
+Q,2,whole caches,7772,8422,12140,23636,8510
+Q,2,ranges,7906,7892,2392,10342,1132
+Q,2,ranges and uncached output,7824,7948,2376,9410,1196
+Q,2,input never changes,9988,10444,206,4744,1132
+Q,4,whole caches,15670,15562,15014,34804,8488
+Q,4,ranges,15548,15660,4416,19424,1200
+Q,4,ranges and uncached output,15684,15898,4654,17986,1196
+Q,4,input never changes,20014,20524,262,8638,1004
+Q,16,whole caches,78956,78822,21590,91128,8454
+Q,16,ranges,79122,79088,16598,82842,8704
+Q,16,ranges and uncached output,79036,79152,16592,68554,9634
+Q,16,input never changes,79702,79914,356,32468,1078
+Q,128,whole caches,595404,595816,21292,562604,8520
+Q,128,ranges,595436,595902,29208,592872,7916
+Q,128,ranges and uncached output,595404,595910,29092,439388,7486
+Q,128,input never changes,591434,591600,356,396510,1128
+
+H,main CPU's code,ME's code,how,main alone A,this,main alone C,main CPU busy until,units by the ME   (cycles, 128 units, output in RAM)
+S,meshes to GE vertices,meshes to GE vertices,main CPU alone,539596,541014,539680,540810,0
+S,meshes to GE vertices,meshes to GE vertices,ME alone,540524,424346,540496,2452,128
+S,meshes to GE vertices,meshes to GE vertices,ME: queue of 128 jobs,540904,435046,540530,20330,128
+S,meshes to GE vertices,meshes to GE vertices,half and half,540324,352436,540304,350682,64
+S,meshes to GE vertices,meshes to GE vertices,meet in the middle,540134,324600,540446,322990,74
+S,transform (FPU),transform (FPU),main CPU alone,1237822,1237882,1238562,1237728,0
+S,transform (FPU),transform (FPU),ME alone,1238428,1197394,1238074,2492,128
+S,transform (FPU),transform (FPU),half and half,1237622,638002,1248468,636270,64
+S,transform (FPU),transform (FPU),meet in the middle,1237662,638972,1237718,637080,67
+S,transform (VFPU),transform (FPU),main CPU alone,808432,808292,808044,808088,0
+S,transform (VFPU),transform (FPU),ME alone,808114,1191020,808684,2432,128
+S,transform (VFPU),transform (FPU),half and half,808386,606042,808098,421844,64
+S,transform (VFPU),transform (FPU),meet in the middle,809730,504934,808214,503312,53
+
+H,GE,ME,main CPU,main cycles a unit,ME cycles a unit,window us (with the GE: its time)
+T,-,nothing,nothing,41605.7,0.0,20084.0
+T,-,nothing,meshes to GE vertices,4616.2,0.0,20005.0
+T,-,nothing,transform (VFPU),6604.2,0.0,20008.0
+T,-,nothing,copy 256 KB,14385.4,0.0,20013.0
+T,-,sound 24 voices,nothing,41599.6,322905.3,20066.0
+T,-,sound 24 voices,meshes to GE vertices,4646.2,323470.0,20008.0
+T,-,sound 24 voices,transform (VFPU),6618.9,323061.5,20011.0
+T,-,sound 24 voices,copy 256 KB,14588.1,324298.7,20031.0
+T,-,meshes to GE vertices,nothing,41615.7,3094.9,20093.0
+T,-,meshes to GE vertices,meshes to GE vertices,5453.6,4282.9,20004.0
+T,-,meshes to GE vertices,transform (VFPU),6909.2,3464.7,20011.0
+T,-,meshes to GE vertices,copy 256 KB,20342.3,5204.8,20029.0
+T,-,copy 256 KB,nothing,41615.4,13365.5,20093.0
+T,-,copy 256 KB,meshes to GE vertices,5026.0,14366.8,20010.0
+T,-,copy 256 KB,transform (VFPU),6689.5,13656.8,20006.0
+T,-,copy 256 KB,copy 256 KB,16179.0,15090.3,20019.0
+T,draws,nothing,nothing,41749.2,0.0,33673.0
+T,draws,nothing,meshes to GE vertices,5989.4,0.0,53073.0
+T,draws,nothing,transform (VFPU),7216.6,0.0,41072.0
+T,draws,nothing,copy 256 KB,21719.4,0.0,66649.0
+T,draws,sound 24 voices,nothing,41747.7,323816.2,33801.0
+T,draws,sound 24 voices,meshes to GE vertices,6045.2,324092.1,53816.0
+T,draws,sound 24 voices,transform (VFPU),7265.2,323942.2,41500.0
+T,draws,sound 24 voices,copy 256 KB,22054.7,324036.2,67660.0
+T,draws,meshes to GE vertices,nothing,41752.3,4319.3,38202.0
+T,draws,meshes to GE vertices,meshes to GE vertices,7513.4,4970.3,76262.0
+T,draws,meshes to GE vertices,transform (VFPU),7972.4,4742.8,53643.0
+T,draws,meshes to GE vertices,copy 256 KB,31604.8,5152.2,97066.0
+T,draws,copy 256 KB,nothing,41752.5,15667.9,39205.0
+T,draws,copy 256 KB,meshes to GE vertices,7049.0,15788.9,73202.0
+T,draws,copy 256 KB,transform (VFPU),7805.8,15414.2,51750.0
+T,draws,copy 256 KB,copy 256 KB,30016.6,16102.2,92799.0
+ME: reset register was 00000040, RAM size 2, bus clocks were 00000000, boots 1, state 2
+clock end: loop 30289 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+total 11 s, wrong results: 0
+END,complete

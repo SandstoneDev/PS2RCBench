@@ -1,0 +1,141 @@
+devkit 0x06060110, PSP
+PACEBENCH b1 - virtual time, waiting, frame pace
+model 8
+ARK settings: ms0:/PSP/SAVEDATA/ARK_01234/SETTINGS.TXT
+  always, cpuclock:333, on
+clock start: loop 30289 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+Do not press HOME, do not sleep. A minute and a half.
+
+H,operation,cycles
+C,charge: look at 64 alarms every time,1135.0
+C,charge: the same with 8 alarms in use,1335.1
+C,charge: 64-bit time and cached next event, a call,31.0
+C,charge: 32-bit countdown to the next event, a call,14.0
+C,charge: 64-bit time and cached next event, inline,22.0
+C,charge: 32-bit countdown to the next event, inline,6.0
+C,back-edge: counter in memory,10.0
+C,back-edge: counter and address in memory,11.0
+C,cycles to us: 64-bit divisions,420.4
+C,cycles to us: one multiplication,16.0
+C,sceKernelGetSystemTimeWide,269.2
+C,sceKernelGetSystemTimeLow,183.1
+C,sceDisplayGetVcount,148.0
+
+background thread alone: 0.989 of the expected speed
+H,wait us,how,late us: median,90 %,most,CPU left %
+W,100,DelayThread,115,116,123,89.6
+W,100,alarm and semaphore,167,169,203,68.2
+W,100,spin,0,1,1,0.0
+W,500,DelayThread,13,18,20,95.5
+W,500,DelayThread cut short, then spin,0,1,1,39.1
+W,500,alarm and semaphore,52,57,132,84.3
+W,500,spin,0,1,1,0.0
+W,1000,DelayThread,13,19,21,97.7
+W,1000,DelayThread cut short, then spin,0,1,1,69.2
+W,1000,alarm and semaphore,52,58,73,91.9
+W,1000,spin,0,1,1,0.0
+W,2000,DelayThread,13,21,22,98.9
+W,2000,DelayThread cut short, then spin,0,1,1,84.5
+W,2000,alarm and semaphore,53,61,74,95.7
+W,2000,spin,0,1,1,0.0
+W,5000,DelayThread,14,21,23,99.5
+W,5000,DelayThread cut short, then spin,0,1,1,93.8
+W,5000,alarm and semaphore,58,64,84,98.1
+W,5000,spin,0,1,1,0.0
+W,16000,DelayThread,22,23,23,99.8
+W,16000,DelayThread cut short, then spin,0,1,1,98.0
+W,16000,alarm and semaphore,67,69,79,99.3
+W,16000,spin,0,1,1,0.0
+display: 16683.22 us a frame, 59.9405 Hz
+DelayThread is asked for 300 us less in what follows
+
+H,guest waits us,how,real us,turns
+L,500,every turn counted, 64 turns a check,1032.2,18432
+L,500,every turn counted, 1024 turns a check,1002.2,18432
+L,500,jump to the next event, 64 turns a check,11.2,128
+L,500,jump to the next event, 1024 turns a check,115.0,2048
+L,2000,every turn counted, 64 turns a check,4117.4,73728
+L,2000,every turn counted, 1024 turns a check,3997.4,73728
+L,2000,jump to the next event, 64 turns a check,11.2,128
+L,2000,jump to the next event, 1024 turns a check,115.0,2048
+L,8000,every turn counted, 64 turns a check,16528.0,294912
+L,8000,every turn counted, 1024 turns a check,16047.6,294912
+L,8000,jump to the next event, 64 turns a check,11.2,128
+L,8000,jump to the next event, 1024 turns a check,115.0,2048
+
+H,load,how,frames a second,mean deviation ms,start to screen ms,work ms,spun ms,stood 1 vblank,2,3,4,5 or more
+F,12 +- 2 ms,no waiting (tears),82.68,0.91,12.07,12.07,0.00,0,0,0,0,0
+F,12 +- 2 ms,next vblank, 2 buffers,59.94,0.00,16.64,12.05,0.00,45,0,0,0,0
+F,12 +- 2 ms,2 vblanks at least, 2 buffers,29.97,0.00,33.32,12.05,0.00,0,45,0,0,0
+F,12 +- 2 ms,33.37 ms by the clock, 3 buffers,29.97,0.00,42.20,12.10,0.27,0,45,0,0,0
+F,12 +- 2 ms,2 vblanks at least, 3 buffers,29.97,0.00,65.76,12.05,0.00,0,45,0,0,0
+F,12 +- 2 ms,33.37 ms by the clock, due at the vblank,29.97,0.00,50.02,12.05,0.29,0,45,0,0,0
+F,12 +- 2 ms,40 ms by the clock, 3 buffers (PAL),24.98,8.01,48.64,12.08,0.27,0,27,18,0,0
+F,12 +- 2 ms,2 vblanks at least, 2 buffers (control),29.97,0.00,33.32,12.05,0.00,0,45,0,0,0
+F,28 +- 2 ms,no waiting (tears),35.59,0.90,28.07,28.07,0.00,0,0,0,0,0
+F,28 +- 2 ms,next vblank, 2 buffers,29.97,0.00,33.32,28.06,0.00,0,45,0,0,0
+F,28 +- 2 ms,2 vblanks at least, 2 buffers,29.97,0.00,33.32,28.06,0.00,0,45,0,0,0
+F,28 +- 2 ms,33.37 ms by the clock, 3 buffers,29.97,0.00,42.20,28.10,0.28,0,45,0,0,0
+F,28 +- 2 ms,2 vblanks at least, 3 buffers,29.97,0.00,64.19,28.06,0.00,0,45,0,0,0
+F,28 +- 2 ms,33.37 ms by the clock, due at the vblank,29.97,0.00,50.02,28.06,0.29,0,45,0,0,0
+F,28 +- 2 ms,40 ms by the clock, 3 buffers (PAL),24.97,8.01,48.64,28.08,0.28,0,27,18,0,0
+F,28 +- 2 ms,2 vblanks at least, 2 buffers (control),29.97,0.00,33.32,28.06,0.00,0,45,0,0,0
+F,30 +- 8 ms,no waiting (tears),32.93,3.61,30.28,30.28,0.00,0,0,0,0,0
+F,30 +- 8 ms,next vblank, 2 buffers,26.44,6.53,37.84,30.27,0.00,0,33,12,0,0
+F,30 +- 8 ms,2 vblanks at least, 2 buffers,26.44,6.53,37.84,30.28,0.00,0,33,12,0,0
+F,30 +- 8 ms,33.37 ms by the clock, 3 buffers,29.97,0.74,41.16,30.30,0.16,1,43,1,0,0
+F,30 +- 8 ms,2 vblanks at least, 3 buffers,29.97,0.00,61.25,30.28,0.00,0,45,0,0,0
+F,30 +- 8 ms,2 vblanks at least, 2 buffers (control),26.44,6.53,37.84,30.28,0.00,0,33,12,0,0
+F,38 +- 4 ms,no waiting (tears),26.19,1.81,38.14,38.14,0.00,0,0,0,0,0
+F,38 +- 4 ms,next vblank, 2 buffers,19.98,0.00,50.01,38.15,0.00,0,0,45,0,0
+F,38 +- 4 ms,2 vblanks at least, 2 buffers,19.98,0.00,50.01,38.15,0.00,0,0,45,0,0
+F,38 +- 4 ms,33.37 ms by the clock, 3 buffers,26.19,6.85,47.19,38.15,0.01,0,32,13,0,0
+F,38 +- 4 ms,2 vblanks at least, 3 buffers,26.19,6.85,46.21,38.15,0.00,0,32,13,0,0
+F,38 +- 4 ms,2 vblanks at least, 2 buffers (control),19.98,0.00,50.01,38.15,0.00,0,0,45,0,0
+F,26 ms and 60 ms every 16th,no waiting (tears),35.38,4.23,28.13,28.12,0.00,0,0,0,0,0
+F,26 ms and 60 ms every 16th,next vblank, 2 buffers,28.10,4.15,35.41,28.12,0.00,0,42,0,3,0
+F,26 ms and 60 ms every 16th,2 vblanks at least, 2 buffers,28.10,4.15,35.41,28.12,0.00,0,42,0,3,0
+F,26 ms and 60 ms every 16th,33.37 ms by the clock, 3 buffers,29.32,4.35,43.07,28.16,0.23,4,38,0,3,0
+F,26 ms and 60 ms every 16th,2 vblanks at least, 3 buffers,29.97,0.00,62.14,28.12,0.00,0,45,0,0,0
+F,26 ms and 60 ms every 16th,2 vblanks at least, 2 buffers (control),28.10,4.15,35.41,28.12,0.00,0,42,0,3,0
+
+H,step ms,picture ms,how,game speed %,pictures a second,most steps for one picture
+G,3,8,a picture after every step,100.0,59.94,1
+G,3,8,2 steps a picture,100.0,29.97,2
+G,3,8,steps by the clock, 1 to 4, 30 pictures at most,100.0,29.97,3
+G,3,8,1 step of double length a picture,100.0,29.97,1
+G,4,14,a picture after every step,92.5,55.47,1
+G,4,14,2 steps a picture,100.0,29.97,2
+G,4,14,steps by the clock, 1 to 4, 30 pictures at most,100.0,29.97,3
+G,4,14,1 step of double length a picture,100.0,29.97,1
+G,6,18,a picture after every step,70.3,42.15,1
+G,6,18,2 steps a picture,100.0,29.97,2
+G,6,18,steps by the clock, 1 to 4, 30 pictures at most,98.4,29.97,2
+G,6,18,1 step of double length a picture,100.0,29.97,1
+G,10,12,a picture after every step,75.8,45.41,1
+G,10,12,2 steps a picture,100.0,29.97,2
+G,10,12,steps by the clock, 1 to 4, 30 pictures at most,98.4,29.97,3
+G,10,12,1 step of double length a picture,100.0,29.97,1
+G,14,20,a picture after every step,49.2,29.49,1
+G,14,20,2 steps a picture,70.2,21.03,2
+G,14,20,steps by the clock, 1 to 4, 30 pictures at most,88.1,13.21,4
+G,14,20,1 step of double length a picture,98.4,29.49,1
+
+H,loading,real ms,guest ms,loading screens drawn
+B,virtual time runs free,1616.3,1735.4,104
+B,idle time waits for the clock,2304.4,1735.4,104
+B,virtual time follows the clock,2573.2,2569.6,154
+B,virtual time runs free (control),1616.4,1735.4,104
+
+H,virtual clock ahead ms,at the first frame,first 30 frames ms (1001 is right),longest frame ms,shortest ms
+R,0,as it is,1001.0,33.4,33.4
+R,400,as it is,1401.0,433.4,33.4
+R,400,clocks set equal,1001.0,33.4,33.4
+R,-400,as it is,601.0,33.4,10.0
+R,-400,clocks set equal,1001.0,33.4,33.4
+clock end: loop 30242 us (333 MHz = ~30250) OK
+clock getters (not trusted): 333/166
+
+total 102 s, wrong results: 0
+END,complete
